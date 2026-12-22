@@ -233,3 +233,37 @@ Browse the <a href="https://evidentlyai.github.io/evidently/api-reference">API R
 
 # :white_check_mark: Discord Community
 If you want to chat and connect, join our [Discord community](https://discord.gg/xZjKRaNp8b)!
+
+
+---
+
+# 📁 Project Folder Structure
+
+The following is a brief overview of the main folders in the Evidently project.
+
+| Folder | Description |
+|---|---|
+| `.devcontainer/` | Contains development container settings. |
+| `.dvc/` | Contains Data Version Control configuration. |
+| `.github/` | Contains GitHub workflows and repository settings. |
+| `api-reference/` | Contains API reference documentation. |
+| `data/` | Stores datasets used for analysis and practice. |
+| `docker/` | Contains Docker configuration files. |
+| `examples/` | Contains example scripts and usage demonstrations. |
+| `images/` | Stores images and screenshots. |
+| `src/` | Contains the main Python source code of Evidently. |
+| `test_data/` | Contains sample data used for testing. |
+| `tests/` | Contains automated test cases. |
+| `ui/` | Contains frontend user interface code. |
+| `workspace/` | Contains workspace-related project files. |
+
+### Important Project Files
+
+| File | Description |
+|---|---|
+| `pyproject.toml` | Defines project metadata, dependencies and tool configurations. |
+| `requirements.dev.txt` | Lists development dependencies. |
+| `requirements.min.txt` | Lists minimal dependencies. |
+| `config.json` | Contains project configuration settings. |
+| `config.yaml` | Contains YAML-based configuration settings. |
+| `README.md` | Provides project information and usage instructions. |

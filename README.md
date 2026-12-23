@@ -28,44 +28,47 @@
 
 Evidently is an open-source Python library to evaluate, test, and monitor ML and LLM systems—from experiments to production.
 
-* 🔡 Works with tabular and text data.
-* ✨ Supports evals for predictive and generative tasks, from classification to RAG.
-* 📚 100+ built-in metrics from data drift detection to LLM judges.
-* 🛠️ Python interface for custom metrics.
-* 🚦 Both offline evals and live monitoring.
-* 💻 Open architecture: easily export data and integrate with existing tools.
+- 🔡 Works with tabular and text data.
+- ✨ Supports evals for predictive and generative tasks, from classification to RAG.
+- 📚 100+ built-in metrics from data drift detection to LLM judges.
+- 🛠️ Python interface for custom metrics.
+- 🚦 Both offline evals and live monitoring.
+- 💻 Open architecture: easily export data and integrate with existing tools.
 
 Evidently is very modular. You can start with one-off evaluations or host a full monitoring service.
 
 ## 1. Reports and Test Suites
 
 **Reports** compute and summarize various data, ML and LLM quality evals.
-* Start with Presets and built-in metrics or customize.
-* Best for experiments, exploratory analysis and debugging.
-* View interactive Reports in Python or export as JSON, Python dictionary, HTML, or view in monitoring UI.
+
+- Start with Presets and built-in metrics or customize.
+- Best for experiments, exploratory analysis and debugging.
+- View interactive Reports in Python or export as JSON, Python dictionary, HTML, or view in monitoring UI.
 
 Turn any Report into a **Test Suite** by adding pass/fail conditions.
-* Best for regression testing, CI/CD checks, or data validation.
-* Zero setup option: auto-generate test conditions from the reference dataset.
-* Simple syntax to set test conditions as `gt` (greater than), `lt` (less than), etc.
 
-| Reports |
-|--|
-|![Report example](https://github.com/evidentlyai/docs/blob/eb1630cdd80d31d55921ff4d34fc7b5e6e9c9f90/images/concepts/report_test_preview.gif)|
+- Best for regression testing, CI/CD checks, or data validation.
+- Zero setup option: auto-generate test conditions from the reference dataset.
+- Simple syntax to set test conditions as `gt` (greater than), `lt` (less than), etc.
+
+| Reports                                                                                                                                      |
+| -------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![Report example](https://github.com/evidentlyai/docs/blob/eb1630cdd80d31d55921ff4d34fc7b5e6e9c9f90/images/concepts/report_test_preview.gif) |
 
 ## 2. Monitoring Dashboard
 
 **Monitoring UI** service helps visualize metrics and test results over time.
 
 You can choose:
-* Self-host the open-source version. [Live demo](https://demo.evidentlyai.com).
-* Sign up for [Evidently Cloud](https://www.evidentlyai.com/register) (Recommended).
+
+- Self-host the open-source version. [Live demo](https://demo.evidentlyai.com).
+- Sign up for [Evidently Cloud](https://www.evidentlyai.com/register) (Recommended).
 
 Evidently Cloud offers a generous free tier and extra features like dataset and user management, alerting, and no-code evals. [Compare OSS vs Cloud](https://docs.evidentlyai.com/faq/oss_vs_cloud).
 
-| Dashboard |
-|--|
-|![Dashboard example](https://github.com/evidentlyai/docs/blob/eb1630cdd80d31d55921ff4d34fc7b5e6e9c9f90/images/dashboard_llm_tabs.gif)|
+| Dashboard                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------- |
+| ![Dashboard example](https://github.com/evidentlyai/docs/blob/eb1630cdd80d31d55921ff4d34fc7b5e6e9c9f90/images/dashboard_llm_tabs.gif) |
 
 # :woman_technologist: Install Evidently
 
@@ -74,6 +77,7 @@ To install from PyPI:
 ```sh
 pip install evidently
 ```
+
 To install Evidently using the Conda installer, run:
 
 ```sh
@@ -138,6 +142,7 @@ my_eval
 # my_eval.json()
 # my_eval.dict()
 ```
+
 You can also choose other evaluators, including LLM-as-a-judge and configure pass/fail conditions.
 
 ### Data and ML evals
@@ -157,7 +162,7 @@ iris_data = datasets.load_iris(as_frame=True)
 iris_frame = iris_data.frame
 ```
 
-Run the **Data Drift** evaluation preset that will test for shift in column distributions. Take the first 60 rows of the dataframe as "current" data and the following as reference.  Get the output in Jupyter notebook:
+Run the **Data Drift** evaluation preset that will test for shift in column distributions. Take the first 60 rows of the dataframe as "current" data and the following as reference. Get the output in Jupyter notebook:
 
 ```python
 report = Report([
@@ -175,23 +180,26 @@ my_eval.save_html("file.html")
 ```
 
 To get the output as JSON or Python dictionary:
+
 ```python
 my_eval.json()
 # my_eval.dict()
 ```
+
 You can choose other Presets, create Reports from individual Metrics and configure pass/fail conditions.
 
 ## Monitoring dashboard
 
 This launches a demo project in the locally hosted Evidently UI. Sign up for [Evidently Cloud](https://docs.evidentlyai.com/docs/setup/cloud) to instantly get a managed version with additional features.
 
-
 if you have [uv](https://docs.astral.sh/uv/) you can run Evidently UI with a single command.
+
 ```shell
 uv run --with evidently evidently ui --demo-projects all
 ```
 
 If you haven’t installed `uv`, create a virtual environment using the standard approach.
+
 ```
 pip install virtualenv
 virtualenv venv
@@ -199,6 +207,7 @@ source venv/bin/activate
 ```
 
 After installing Evidently (`pip install evidently`), run the Evidently UI with the demo projects:
+
 ```
 evidently ui --demo-projects all
 ```
@@ -211,29 +220,30 @@ Evidently has 100+ built-in evals. You can also add custom ones.
 
 Here are examples of things you can check:
 
-|                           |                          |
-|:-------------------------:|:------------------------:|
-| **🔡 Text descriptors**   | **📝 LLM outputs**       |
+|                                                                                          |                                                                                                        |
+| :--------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------: |
+|                                 **🔡 Text descriptors**                                  |                                           **📝 LLM outputs**                                           |
 | Length, sentiment, toxicity, language, special symbols, regular expression matches, etc. | Semantic similarity, retrieval relevance, summarization quality, etc. with model- and LLM-based evals. |
-| **🛢 Data quality**       | **📊 Data distribution drift** |
-| Missing values, duplicates, min-max ranges, new categorical values, correlations, etc. | 20+ statistical tests and distance metrics to compare shifts in data distribution. |
-| **🎯 Classification**     | **📈 Regression**        |
-| Accuracy, precision, recall, ROC AUC, confusion matrix, bias, etc. | MAE, ME, RMSE, error distribution, error normality, error bias, etc. |
-| **🗂 Ranking (inc. RAG)** | **🛒 Recommendations**   |
-| NDCG, MAP, MRR, Hit Rate, etc. | Serendipity, novelty, diversity, popularity bias, etc. |
-
+|                                   **🛢 Data quality**                                    |                                     **📊 Data distribution drift**                                     |
+|  Missing values, duplicates, min-max ranges, new categorical values, correlations, etc.  |           20+ statistical tests and distance metrics to compare shifts in data distribution.           |
+|                                  **🎯 Classification**                                   |                                           **📈 Regression**                                            |
+|            Accuracy, precision, recall, ROC AUC, confusion matrix, bias, etc.            |                  MAE, ME, RMSE, error distribution, error normality, error bias, etc.                  |
+|                                **🗂 Ranking (inc. RAG)**                                 |                                         **🛒 Recommendations**                                         |
+|                              NDCG, MAP, MRR, Hit Rate, etc.                              |                         Serendipity, novelty, diversity, popularity bias, etc.                         |
 
 # :computer: Contributions
+
 We welcome contributions! Read the [Guide](CONTRIBUTING.md) to learn more.
 
 # :books: Documentation
+
 For more examples, refer to the complete <a href="https://docs.evidentlyai.com">Documentation</a>.
 
 Browse the <a href="https://evidentlyai.github.io/evidently/api-reference">API Reference</a> for detailed API documentation.
 
 # :white_check_mark: Discord Community
-If you want to chat and connect, join our [Discord community](https://discord.gg/xZjKRaNp8b)!
 
+If you want to chat and connect, join our [Discord community](https://discord.gg/xZjKRaNp8b)!
 
 ---
 
@@ -241,29 +251,75 @@ If you want to chat and connect, join our [Discord community](https://discord.gg
 
 The following is a brief overview of the main folders in the Evidently project.
 
-| Folder | Description |
-|---|---|
-| `.devcontainer/` | Contains development container settings. |
-| `.dvc/` | Contains Data Version Control configuration. |
-| `.github/` | Contains GitHub workflows and repository settings. |
-| `api-reference/` | Contains API reference documentation. |
-| `data/` | Stores datasets used for analysis and practice. |
-| `docker/` | Contains Docker configuration files. |
-| `examples/` | Contains example scripts and usage demonstrations. |
-| `images/` | Stores images and screenshots. |
-| `src/` | Contains the main Python source code of Evidently. |
-| `test_data/` | Contains sample data used for testing. |
-| `tests/` | Contains automated test cases. |
-| `ui/` | Contains frontend user interface code. |
-| `workspace/` | Contains workspace-related project files. |
+| Folder           | Description                                        |
+| ---------------- | -------------------------------------------------- |
+| `.devcontainer/` | Contains development container settings.           |
+| `.dvc/`          | Contains Data Version Control configuration.       |
+| `.github/`       | Contains GitHub workflows and repository settings. |
+| `api-reference/` | Contains API reference documentation.              |
+| `data/`          | Stores datasets used for analysis and practice.    |
+| `docker/`        | Contains Docker configuration files.               |
+| `examples/`      | Contains example scripts and usage demonstrations. |
+| `images/`        | Stores images and screenshots.                     |
+| `src/`           | Contains the main Python source code of Evidently. |
+| `test_data/`     | Contains sample data used for testing.             |
+| `tests/`         | Contains automated test cases.                     |
+| `ui/`            | Contains frontend user interface code.             |
+| `workspace/`     | Contains workspace-related project files.          |
 
 ### Important Project Files
 
-| File | Description |
-|---|---|
-| `pyproject.toml` | Defines project metadata, dependencies and tool configurations. |
-| `requirements.dev.txt` | Lists development dependencies. |
-| `requirements.min.txt` | Lists minimal dependencies. |
-| `config.json` | Contains project configuration settings. |
-| `config.yaml` | Contains YAML-based configuration settings. |
-| `README.md` | Provides project information and usage instructions. |
+| File                   | Description                                                     |
+| ---------------------- | --------------------------------------------------------------- |
+| `pyproject.toml`       | Defines project metadata, dependencies and tool configurations. |
+| `requirements.dev.txt` | Lists development dependencies.                                 |
+| `requirements.min.txt` | Lists minimal dependencies.                                     |
+| `config.json`          | Contains project configuration settings.                        |
+| `config.yaml`          | Contains YAML-based configuration settings.                     |
+| `README.md`            | Provides project information and usage instructions.            |
+
+## W1D3 - Data Flow Analysis
+
+### Project: Evidently AI
+
+Explored the RAG module in `src/evidently/llm/rag/index.py`.
+
+### Data Flow
+
+Text Files / Text Chunks
+|
+v
+Read Text Content
+|
+v
+Split Text into Chunks
+|
+v
+Create Data Collection
+|
+v
+Generate Text Embeddings
+|
+v
+Convert Embeddings into NumPy float32 Arrays
+|
+v
+FAISS Similarity Search
+
+### NumPy Usage
+
+NumPy is used to convert text embeddings into numerical arrays.
+
+Example:
+
+`np.array(embedding).astype("float32")`
+
+This converts embeddings into 32-bit floating-point arrays for FAISS compatibility.
+
+### Key Learnings
+
+- Understood how text files are loaded.
+- Learned how text is divided into smaller chunks.
+- Understood the purpose of text embeddings.
+- Identified NumPy usage in the RAG module.
+- Learned why float32 arrays are used for FAISS compatibility.

@@ -1,0 +1,801 @@
+review_id,product_id,category,rating,review_date,review_text,sentiment,split,cleaned_review
+R0001,P064,Home,4,2026-03-09,"The home item is great, family loves it. Delivery was quick.",positive,train,the home item is great family loves it delivery was quick
+R0002,P032,Fashion,2,2026-09-09,"The fashion item is not worth it, I want a refund. Ordered last month.",negative,train,the fashion item is not worth it i want a refund ordered last month
+R0003,P077,Electronics,1,2026-01-23,"The electronics item is not worth it, stopped working.",negative,train,the electronics item is not worth it stopped working
+R0004,P004,Fashion,2,2026-07-17,"The fashion item is very bad, nothing like the photo. Ordered last month.",negative,train,the fashion item is very bad nothing like the photo ordered last month
+R0005,P035,Beauty,2,2026-07-17,"The beauty item is disappointing, arrived damaged.",negative,train,the beauty item is disappointing arrived damaged
+R0006,P092,Grocery,1,2026-03-16,"The grocery item is very bad, arrived damaged. Ordered last month.",negative,train,the grocery item is very bad arrived damaged ordered last month
+R0007,P010,Grocery,1,2026-04-19,"The grocery item is very bad, I want a refund.",negative,train,the grocery item is very bad i want a refund
+R0008,P012,Home,1,2026-04-22,"The home item is not worth it, nothing like the photo.",negative,train,the home item is not worth it nothing like the photo
+R0009,P059,Electronics,5,2026-10-12,"The electronics item is worth it, I would buy again. Ordered last month.",positive,train,the electronics item is worth it i would buy again ordered last month
+R0010,P080,Home,5,2026-01-16,"The home item is great, I would buy again.",positive,train,the home item is great i would buy again
+R0011,P044,Electronics,2,2026-09-10,"The electronics item is not worth it, stopped working.",negative,train,the electronics item is not worth it stopped working
+R0012,P058,Fashion,5,2026-06-17,"The fashion item is great, exactly as described. Ordered last month.",positive,train,the fashion item is great exactly as described ordered last month
+R0013,P046,Home,3,2026-02-10,"The home item is average, will see how it lasts.",neutral,train,the home item is average will see how it lasts
+R0014,P015,Grocery,5,2026-06-05,"The grocery item is excellent, family loves it. Delivery was quick.",positive,train,the grocery item is excellent family loves it delivery was quick
+R0015,P001,Home,5,2026-01-07,"The home item is great, family loves it. Ordered last month.",positive,train,the home item is great family loves it ordered last month
+R0016,P062,Grocery,2,2026-05-24,"The grocery item is not worth it, I want a refund.",negative,train,the grocery item is not worth it i want a refund
+R0017,P056,Electronics,1,2026-11-13,"The electronics item is poor, stopped working. Packaging was plain.",negative,train,the electronics item is poor stopped working packaging was plain
+R0018,P002,Fashion,1,2026-01-16,"The fashion item is terrible, I want a refund. Packaging was plain.",negative,train,the fashion item is terrible i want a refund packaging was plain
+R0019,P107,Electronics,4,2026-11-19,"The electronics item is great, I would buy again.",positive,train,the electronics item is great i would buy again
+R0020,P083,Fashion,1,2026-06-24,"The fashion item is disappointing, stopped working. Packaging was plain.",negative,train,the fashion item is disappointing stopped working packaging was plain
+R0021,P115,Electronics,4,2026-07-04,"The electronics item is very good, exactly as described. Packaging was plain.",positive,train,the electronics item is very good exactly as described packaging was plain
+R0022,P055,Beauty,4,2026-11-02,"The beauty item is superb, family loves it.",positive,train,the beauty item is superb family loves it
+R0023,P004,Grocery,1,2026-11-10,"The grocery item is decent, does the job. Ordered last month.",negative,train,the grocery item is decent does the job ordered last month
+R0024,P005,Grocery,4,2026-01-06,"The grocery item is very good, works perfectly. Packaging was plain.",positive,train,the grocery item is very good works perfectly packaging was plain
+R0025,P014,Electronics,2,2026-02-28,"The electronics item is not worth it, nothing like the photo.",negative,train,the electronics item is not worth it nothing like the photo
+R0026,P099,Fashion,4,2026-09-24,"The fashion item is worth it, family loves it. Ordered last month.",positive,train,the fashion item is worth it family loves it ordered last month
+R0027,P066,Beauty,3,2026-01-21,"The beauty item is okay, as expected for the price. Packaging was plain.",neutral,train,the beauty item is okay as expected for the price packaging was plain
+R0028,P044,Fashion,4,2026-09-17,"The fashion item is very good, works perfectly. Delivery was quick.",positive,train,the fashion item is very good works perfectly delivery was quick
+R0029,P006,Beauty,4,2026-03-28,"The beauty item is excellent, exactly as described. Delivery was quick.",positive,train,the beauty item is excellent exactly as described delivery was quick
+R0030,P098,Grocery,5,2026-10-05,"The grocery item is excellent, works perfectly. Delivery was quick.",positive,train,the grocery item is excellent works perfectly delivery was quick
+R0031,P065,Fashion,2,2026-05-17,"The fashion item is not worth it, stopped working. Packaging was plain.",negative,train,the fashion item is not worth it stopped working packaging was plain
+R0032,P021,Beauty,1,2026-04-14,"The beauty item is very bad, nothing like the photo. Ordered last month.",negative,train,the beauty item is very bad nothing like the photo ordered last month
+R0033,P021,Electronics,2,2026-04-19,"The electronics item is poor, arrived damaged.",negative,train,the electronics item is poor arrived damaged
+R0034,P073,Grocery,5,2026-05-02,"The grocery item is great, works perfectly. Packaging was plain.",positive,train,the grocery item is great works perfectly packaging was plain
+R0035,P114,Electronics,5,2026-04-18,"The electronics item is very good, exactly as described. Delivery was quick.",positive,train,the electronics item is very good exactly as described delivery was quick
+R0036,P047,Electronics,1,2026-08-14,"The electronics item is poor, stopped working. Ordered last month.",negative,train,the electronics item is poor stopped working ordered last month
+R0037,P120,Fashion,1,2026-05-05,"The fashion item is very bad, stopped working.",negative,train,the fashion item is very bad stopped working
+R0038,P010,Electronics,4,2026-03-13,"The electronics item is great, exactly as described. Delivery was quick.",positive,train,the electronics item is great exactly as described delivery was quick
+R0039,P109,Electronics,1,2026-10-20,"The electronics item is not worth it, I want a refund. Delivery was quick.",negative,train,the electronics item is not worth it i want a refund delivery was quick
+R0040,P035,Grocery,2,2026-11-18,"The grocery item is poor, arrived damaged. Ordered last month.",negative,train,the grocery item is poor arrived damaged ordered last month
+R0041,P060,Grocery,5,2026-11-11,"The grocery item is very good, I would buy again. Packaging was plain.",positive,train,the grocery item is very good i would buy again packaging was plain
+R0042,P096,Fashion,2,2026-01-01,"The fashion item is terrible, stopped working. Delivery was quick.",negative,train,the fashion item is terrible stopped working delivery was quick
+R0043,P046,Grocery,4,2026-07-06,"The grocery item is worth it, family loves it. Ordered last month.",positive,train,the grocery item is worth it family loves it ordered last month
+R0044,P065,Home,5,2026-03-26,"The home item is excellent, works perfectly. Ordered last month.",positive,train,the home item is excellent works perfectly ordered last month
+R0045,P012,Grocery,2,2026-02-02,"The grocery item is terrible, I want a refund. Ordered last month.",negative,train,the grocery item is terrible i want a refund ordered last month
+R0046,P058,Home,1,2026-03-22,"The home item is not worth it, nothing like the photo.",negative,train,the home item is not worth it nothing like the photo
+R0047,P015,Electronics,4,2026-04-27,"The electronics item is worth it, I would buy again. Packaging was plain.",positive,train,the electronics item is worth it i would buy again packaging was plain
+R0048,P016,Beauty,3,2026-01-19,"The beauty item is average, will see how it lasts. Ordered last month.",neutral,train,the beauty item is average will see how it lasts ordered last month
+R0049,P030,Fashion,2,2026-04-05,"The fashion item is terrible, stopped working. Delivery was quick.",negative,train,the fashion item is terrible stopped working delivery was quick
+R0050,P058,Beauty,1,2026-02-10,"The beauty item is poor, I want a refund. Ordered last month.",negative,train,the beauty item is poor i want a refund ordered last month
+R0051,P087,Fashion,4,2026-10-28,"The fashion item is nothing special, as expected for the price. Ordered last month.",positive,train,the fashion item is nothing special as expected for the price ordered last month
+R0052,P070,Beauty,5,2026-11-04,"The beauty item is great, I would buy again. Ordered last month.",positive,train,the beauty item is great i would buy again ordered last month
+R0053,P102,Electronics,2,2026-03-05,"The electronics item is not worth it, nothing like the photo. Ordered last month.",negative,train,the electronics item is not worth it nothing like the photo ordered last month
+R0054,P092,Home,5,2026-10-24,"The home item is superb, exactly as described. Delivery was quick.",positive,train,the home item is superb exactly as described delivery was quick
+R0055,P042,Grocery,3,2026-10-12,"The grocery item is nothing special, some pros and cons. Ordered last month.",neutral,train,the grocery item is nothing special some pros and cons ordered last month
+R0056,P029,Home,3,2026-07-27,"The home item is okay, does the job. Delivery was quick.",neutral,train,the home item is okay does the job delivery was quick
+R0057,P085,Electronics,5,2026-10-02,"The electronics item is very good, works perfectly.",positive,train,the electronics item is very good works perfectly
+R0058,P112,Home,3,2026-10-26,"The home item is nothing special, as expected for the price. Ordered last month.",neutral,train,the home item is nothing special as expected for the price ordered last month
+R0059,P090,Electronics,3,2026-01-03,"The electronics item is nothing special, as expected for the price. Packaging was plain.",neutral,train,the electronics item is nothing special as expected for the price packaging was plain
+R0060,P108,Beauty,4,2026-03-09,"The beauty item is very good, I would buy again. Packaging was plain.",positive,train,the beauty item is very good i would buy again packaging was plain
+R0061,P015,Fashion,2,2026-05-14,"The fashion item is poor, nothing like the photo. Delivery was quick.",negative,train,the fashion item is poor nothing like the photo delivery was quick
+R0062,P080,Electronics,5,2026-09-12,"The electronics item is worth it, exactly as described.",positive,train,the electronics item is worth it exactly as described
+R0063,P026,Grocery,4,2026-01-03,"The grocery item is worth it, works perfectly. Delivery was quick.",positive,train,the grocery item is worth it works perfectly delivery was quick
+R0064,P006,Beauty,2,2026-02-13,"The beauty item is disappointing, stopped working.",negative,train,the beauty item is disappointing stopped working
+R0065,P041,Grocery,1,2026-04-13,"The grocery item is not worth it, nothing like the photo. Delivery was quick.",negative,train,the grocery item is not worth it nothing like the photo delivery was quick
+R0066,P110,Fashion,4,2026-01-06,"The fashion item is worth it, I would buy again.",positive,train,the fashion item is worth it i would buy again
+R0067,P071,Grocery,5,2026-08-21,"The grocery item is worth it, family loves it.",positive,train,the grocery item is worth it family loves it
+R0068,P040,Electronics,5,2026-02-14,"The electronics item is superb, exactly as described. Delivery was quick.",positive,train,the electronics item is superb exactly as described delivery was quick
+R0069,P059,Electronics,3,2026-11-07,"The electronics item is decent, does the job. Ordered last month.",neutral,train,the electronics item is decent does the job ordered last month
+R0070,P083,Grocery,3,2026-07-05,"The grocery item is fine, does the job. Ordered last month.",neutral,train,the grocery item is fine does the job ordered last month
+R0071,P080,Home,4,2026-05-09,"The home item is excellent, exactly as described. Ordered last month.",positive,train,the home item is excellent exactly as described ordered last month
+R0072,P004,Grocery,5,2026-04-13,"The grocery item is excellent, family loves it. Delivery was quick.",positive,train,the grocery item is excellent family loves it delivery was quick
+R0073,P059,Home,5,2026-05-03,"The home item is superb, family loves it. Packaging was plain.",positive,train,the home item is superb family loves it packaging was plain
+R0074,P011,Fashion,5,2026-02-27,"The fashion item is worth it, I would buy again. Packaging was plain.",positive,train,the fashion item is worth it i would buy again packaging was plain
+R0075,P068,Grocery,2,2026-06-27,"The grocery item is very bad, I want a refund.",negative,train,the grocery item is very bad i want a refund
+R0076,P049,Home,3,2026-06-02,"The home item is decent, does the job. Packaging was plain.",neutral,train,the home item is decent does the job packaging was plain
+R0077,P065,Home,5,2026-09-10,"The home item is excellent, exactly as described.",positive,train,the home item is excellent exactly as described
+R0078,P015,Grocery,5,2026-05-18,"The grocery item is worth it, works perfectly. Delivery was quick.",positive,train,the grocery item is worth it works perfectly delivery was quick
+R0079,P109,Fashion,4,2026-03-23,"The fashion item is excellent, family loves it.",positive,train,the fashion item is excellent family loves it
+R0080,P002,Beauty,4,2026-03-09,"The beauty item is great, I would buy again. Packaging was plain.",positive,train,the beauty item is great i would buy again packaging was plain
+R0081,P079,Grocery,5,2026-04-15,"The grocery item is superb, exactly as described.",positive,train,the grocery item is superb exactly as described
+R0082,P088,Electronics,1,2026-07-17,"The electronics item is disappointing, arrived damaged. Ordered last month.",negative,train,the electronics item is disappointing arrived damaged ordered last month
+R0083,P101,Beauty,4,2026-06-07,"The beauty item is excellent, family loves it. Delivery was quick.",positive,train,the beauty item is excellent family loves it delivery was quick
+R0084,P066,Beauty,2,2026-10-08,"The beauty item is poor, nothing like the photo. Delivery was quick.",negative,train,the beauty item is poor nothing like the photo delivery was quick
+R0085,P075,Fashion,1,2026-03-01,"The fashion item is disappointing, nothing like the photo. Ordered last month.",negative,train,the fashion item is disappointing nothing like the photo ordered last month
+R0086,P012,Fashion,4,2026-02-03,"The fashion item is superb, works perfectly. Delivery was quick.",positive,train,the fashion item is superb works perfectly delivery was quick
+R0087,P120,Electronics,5,2026-01-26,"The electronics item is worth it, works perfectly.",positive,train,the electronics item is worth it works perfectly
+R0088,P108,Fashion,3,2026-09-20,"The fashion item is decent, will see how it lasts. Ordered last month.",neutral,train,the fashion item is decent will see how it lasts ordered last month
+R0089,P037,Grocery,4,2026-03-06,"The grocery item is great, exactly as described. Ordered last month.",positive,train,the grocery item is great exactly as described ordered last month
+R0090,P061,Grocery,3,2026-03-14,"The grocery item is okay, as expected for the price. Packaging was plain.",neutral,train,the grocery item is okay as expected for the price packaging was plain
+R0091,P053,Fashion,5,2026-11-07,"The fashion item is great, works perfectly. Packaging was plain.",positive,train,the fashion item is great works perfectly packaging was plain
+R0092,P087,Grocery,3,2026-10-09,"The grocery item is worth it, family loves it. Delivery was quick.",neutral,train,the grocery item is worth it family loves it delivery was quick
+R0093,P103,Electronics,1,2026-10-07,"The electronics item is poor, arrived damaged.",negative,train,the electronics item is poor arrived damaged
+R0094,P103,Home,2,2026-11-13,"The home item is not worth it, arrived damaged.",negative,train,the home item is not worth it arrived damaged
+R0095,P071,Fashion,5,2026-03-06,"The fashion item is superb, works perfectly. Delivery was quick.",positive,train,the fashion item is superb works perfectly delivery was quick
+R0096,P100,Home,1,2026-09-13,"The home item is terrible, stopped working. Packaging was plain.",negative,train,the home item is terrible stopped working packaging was plain
+R0097,P029,Beauty,3,2026-07-20,"The beauty item is nothing special, will see how it lasts.",neutral,train,the beauty item is nothing special will see how it lasts
+R0098,P059,Electronics,2,2026-06-16,"The electronics item is very bad, I want a refund.",negative,train,the electronics item is very bad i want a refund
+R0099,P011,Grocery,2,2026-02-07,"The grocery item is terrible, arrived damaged. Delivery was quick.",negative,train,the grocery item is terrible arrived damaged delivery was quick
+R0100,P068,Beauty,5,2026-09-10,"The beauty item is very good, family loves it. Packaging was plain.",positive,train,the beauty item is very good family loves it packaging was plain
+R0101,P033,Fashion,1,2026-08-05,"The fashion item is very bad, arrived damaged. Delivery was quick.",negative,train,the fashion item is very bad arrived damaged delivery was quick
+R0102,P120,Electronics,5,2026-11-03,"The electronics item is worth it, exactly as described. Delivery was quick.",positive,train,the electronics item is worth it exactly as described delivery was quick
+R0103,P104,Beauty,4,2026-04-03,"The beauty item is very good, family loves it.",positive,train,the beauty item is very good family loves it
+R0104,P066,Electronics,4,2026-04-25,"The electronics item is very good, family loves it. Packaging was plain.",positive,train,the electronics item is very good family loves it packaging was plain
+R0105,P098,Grocery,1,2026-10-14,"The grocery item is terrible, stopped working. Delivery was quick.",negative,train,the grocery item is terrible stopped working delivery was quick
+R0106,P042,Fashion,4,2026-02-04,"The fashion item is great, works perfectly.",positive,train,the fashion item is great works perfectly
+R0107,P034,Home,5,2026-08-17,"The home item is worth it, exactly as described.",positive,train,the home item is worth it exactly as described
+R0108,P006,Grocery,3,2026-08-27,"The grocery item is okay, does the job. Delivery was quick.",neutral,train,the grocery item is okay does the job delivery was quick
+R0109,P078,Beauty,4,2026-05-06,"The beauty item is superb, works perfectly.",positive,train,the beauty item is superb works perfectly
+R0110,P021,Fashion,1,2026-08-19,"The fashion item is terrible, I want a refund. Packaging was plain.",negative,train,the fashion item is terrible i want a refund packaging was plain
+R0111,P052,Grocery,3,2026-03-06,"The grocery item is nothing special, as expected for the price. Packaging was plain.",neutral,train,the grocery item is nothing special as expected for the price packaging was plain
+R0112,P049,Fashion,5,2026-04-01,"The fashion item is superb, I would buy again. Packaging was plain.",positive,train,the fashion item is superb i would buy again packaging was plain
+R0113,P117,Grocery,1,2026-03-28,"The grocery item is poor, nothing like the photo. Packaging was plain.",negative,train,the grocery item is poor nothing like the photo packaging was plain
+R0114,P057,Beauty,3,2026-02-28,"The beauty item is poor, arrived damaged. Ordered last month.",neutral,train,the beauty item is poor arrived damaged ordered last month
+R0115,P029,Beauty,1,2026-10-22,"The beauty item is disappointing, arrived damaged.",negative,train,the beauty item is disappointing arrived damaged
+R0116,P081,Fashion,3,2026-08-01,"The fashion item is okay, does the job. Ordered last month.",neutral,train,the fashion item is okay does the job ordered last month
+R0117,P109,Grocery,5,2026-02-04,"The grocery item is worth it, family loves it. Ordered last month.",positive,train,the grocery item is worth it family loves it ordered last month
+R0118,P085,Beauty,5,2026-04-06,"The beauty item is excellent, works perfectly. Ordered last month.",positive,train,the beauty item is excellent works perfectly ordered last month
+R0119,P073,Home,3,2026-09-08,"The home item is okay, will see how it lasts. Delivery was quick.",neutral,train,the home item is okay will see how it lasts delivery was quick
+R0120,P052,Grocery,3,2026-07-18,"The grocery item is fine, will see how it lasts. Ordered last month.",neutral,train,the grocery item is fine will see how it lasts ordered last month
+R0121,P032,Grocery,2,2026-05-11,"The grocery item is disappointing, nothing like the photo. Packaging was plain.",negative,train,the grocery item is disappointing nothing like the photo packaging was plain
+R0122,P101,Beauty,2,2026-05-04,"The beauty item is terrible, I want a refund. Ordered last month.",negative,train,the beauty item is terrible i want a refund ordered last month
+R0123,P055,Fashion,4,2026-07-19,"The fashion item is worth it, works perfectly. Delivery was quick.",positive,train,the fashion item is worth it works perfectly delivery was quick
+R0124,P014,Grocery,1,2026-11-06,"The grocery item is not worth it, nothing like the photo. Ordered last month.",negative,train,the grocery item is not worth it nothing like the photo ordered last month
+R0125,P010,Home,5,2026-06-24,"The home item is great, works perfectly. Delivery was quick.",positive,train,the home item is great works perfectly delivery was quick
+R0126,P114,Home,5,2026-10-02,"The home item is superb, exactly as described. Ordered last month.",positive,train,the home item is superb exactly as described ordered last month
+R0127,P057,Grocery,4,2026-08-26,"The grocery item is excellent, exactly as described. Delivery was quick.",positive,train,the grocery item is excellent exactly as described delivery was quick
+R0128,P030,Home,2,2026-07-25,"The home item is not worth it, arrived damaged. Delivery was quick.",negative,train,the home item is not worth it arrived damaged delivery was quick
+R0129,P083,Fashion,5,2026-01-01,"The fashion item is worth it, family loves it.",positive,train,the fashion item is worth it family loves it
+R0130,P020,Home,5,2026-05-27,"The home item is superb, I would buy again. Delivery was quick.",positive,train,the home item is superb i would buy again delivery was quick
+R0131,P041,Home,3,2026-08-26,"The home item is decent, does the job. Ordered last month.",neutral,train,the home item is decent does the job ordered last month
+R0132,P103,Grocery,5,2026-08-19,"The grocery item is worth it, I would buy again. Delivery was quick.",positive,train,the grocery item is worth it i would buy again delivery was quick
+R0133,P080,Fashion,4,2026-02-28,"The fashion item is worth it, works perfectly. Packaging was plain.",positive,train,the fashion item is worth it works perfectly packaging was plain
+R0134,P030,Fashion,1,2026-07-09,"The fashion item is terrible, nothing like the photo.",negative,train,the fashion item is terrible nothing like the photo
+R0135,P116,Fashion,1,2026-01-27,"The fashion item is terrible, I want a refund.",negative,train,the fashion item is terrible i want a refund
+R0136,P095,Home,4,2026-11-20,"The home item is great, family loves it. Packaging was plain.",positive,train,the home item is great family loves it packaging was plain
+R0137,P074,Home,1,2026-08-07,"The home item is terrible, nothing like the photo. Packaging was plain.",negative,train,the home item is terrible nothing like the photo packaging was plain
+R0138,P108,Grocery,3,2026-04-01,"The grocery item is nothing special, does the job. Delivery was quick.",neutral,train,the grocery item is nothing special does the job delivery was quick
+R0139,P087,Home,1,2026-06-02,"The home item is not worth it, stopped working. Delivery was quick.",negative,train,the home item is not worth it stopped working delivery was quick
+R0140,P006,Grocery,3,2026-05-06,"The grocery item is fine, some pros and cons. Ordered last month.",neutral,train,the grocery item is fine some pros and cons ordered last month
+R0141,P098,Beauty,5,2026-04-11,"The beauty item is superb, exactly as described.",positive,train,the beauty item is superb exactly as described
+R0142,P063,Electronics,5,2026-05-09,"The electronics item is very good, works perfectly. Packaging was plain.",positive,train,the electronics item is very good works perfectly packaging was plain
+R0143,P091,Fashion,4,2026-10-16,"The fashion item is very good, I would buy again. Ordered last month.",positive,train,the fashion item is very good i would buy again ordered last month
+R0144,P001,Grocery,2,2026-08-23,"The grocery item is poor, arrived damaged. Ordered last month.",negative,train,the grocery item is poor arrived damaged ordered last month
+R0145,P087,Electronics,4,2026-08-23,"The electronics item is superb, family loves it. Delivery was quick.",positive,train,the electronics item is superb family loves it delivery was quick
+R0146,P045,Electronics,1,2026-08-17,"The electronics item is terrible, nothing like the photo. Packaging was plain.",negative,train,the electronics item is terrible nothing like the photo packaging was plain
+R0147,P070,Fashion,4,2026-11-02,"The fashion item is excellent, exactly as described.",positive,train,the fashion item is excellent exactly as described
+R0148,P065,Grocery,3,2026-09-03,"The grocery item is nothing special, will see how it lasts. Delivery was quick.",neutral,train,the grocery item is nothing special will see how it lasts delivery was quick
+R0149,P051,Beauty,4,2026-07-18,"The beauty item is superb, exactly as described. Delivery was quick.",positive,train,the beauty item is superb exactly as described delivery was quick
+R0150,P089,Grocery,5,2026-09-08,"The grocery item is great, exactly as described. Delivery was quick.",positive,train,the grocery item is great exactly as described delivery was quick
+R0151,P016,Home,2,2026-08-17,"The home item is not worth it, I want a refund. Ordered last month.",negative,train,the home item is not worth it i want a refund ordered last month
+R0152,P108,Beauty,4,2026-02-21,"The beauty item is superb, family loves it. Packaging was plain.",positive,train,the beauty item is superb family loves it packaging was plain
+R0153,P025,Grocery,4,2026-02-25,"The grocery item is very good, exactly as described. Ordered last month.",positive,train,the grocery item is very good exactly as described ordered last month
+R0154,P020,Electronics,3,2026-06-17,"The electronics item is okay, does the job. Packaging was plain.",neutral,train,the electronics item is okay does the job packaging was plain
+R0155,P097,Grocery,2,2026-11-23,"The grocery item is poor, arrived damaged.",negative,train,the grocery item is poor arrived damaged
+R0156,P021,Home,3,2026-11-21,"The home item is decent, will see how it lasts.",neutral,train,the home item is decent will see how it lasts
+R0157,P066,Fashion,5,2026-01-02,"The fashion item is very good, family loves it. Packaging was plain.",positive,train,the fashion item is very good family loves it packaging was plain
+R0158,P061,Beauty,3,2026-09-09,"The beauty item is okay, will see how it lasts. Ordered last month.",neutral,train,the beauty item is okay will see how it lasts ordered last month
+R0159,P049,Grocery,3,2026-08-14,"The grocery item is fine, some pros and cons. Ordered last month.",neutral,train,the grocery item is fine some pros and cons ordered last month
+R0160,P006,Electronics,5,2026-02-21,"The electronics item is excellent, exactly as described. Packaging was plain.",positive,train,the electronics item is excellent exactly as described packaging was plain
+R0161,P061,Home,5,2026-03-11,"The home item is great, exactly as described. Delivery was quick.",positive,train,the home item is great exactly as described delivery was quick
+R0162,P062,Grocery,5,2026-05-06,"The grocery item is excellent, family loves it. Packaging was plain.",positive,train,the grocery item is excellent family loves it packaging was plain
+R0163,P037,Electronics,1,2026-05-21,"The electronics item is not worth it, arrived damaged.",negative,train,the electronics item is not worth it arrived damaged
+R0164,P079,Home,1,2026-06-15,"The home item is terrible, nothing like the photo. Delivery was quick.",negative,train,the home item is terrible nothing like the photo delivery was quick
+R0165,P089,Home,5,2026-04-08,"The home item is excellent, works perfectly.",positive,train,the home item is excellent works perfectly
+R0166,P114,Beauty,3,2026-06-11,"The beauty item is nothing special, will see how it lasts. Packaging was plain.",neutral,train,the beauty item is nothing special will see how it lasts packaging was plain
+R0167,P023,Grocery,3,2026-08-13,"The grocery item is decent, some pros and cons. Delivery was quick.",neutral,train,the grocery item is decent some pros and cons delivery was quick
+R0168,P033,Home,3,2026-02-08,"The home item is average, as expected for the price. Ordered last month.",neutral,train,the home item is average as expected for the price ordered last month
+R0169,P095,Home,4,2026-09-17,"The home item is superb, family loves it.",positive,train,the home item is superb family loves it
+R0170,P070,Home,2,2026-08-07,"The home item is terrible, nothing like the photo.",negative,train,the home item is terrible nothing like the photo
+R0171,P011,Electronics,5,2026-02-10,"The electronics item is very good, exactly as described.",positive,train,the electronics item is very good exactly as described
+R0172,P054,Beauty,2,2026-01-21,"The beauty item is very bad, arrived damaged. Delivery was quick.",negative,train,the beauty item is very bad arrived damaged delivery was quick
+R0173,P115,Electronics,1,2026-04-11,"The electronics item is poor, I want a refund. Ordered last month.",negative,train,the electronics item is poor i want a refund ordered last month
+R0174,P017,Home,3,2026-10-20,"The home item is fine, will see how it lasts. Delivery was quick.",neutral,train,the home item is fine will see how it lasts delivery was quick
+R0175,P059,Home,5,2026-10-07,"The home item is great, I would buy again. Ordered last month.",positive,train,the home item is great i would buy again ordered last month
+R0176,P098,Fashion,5,2026-10-17,"The fashion item is excellent, exactly as described.",positive,train,the fashion item is excellent exactly as described
+R0177,P078,Grocery,4,2026-01-25,"The grocery item is superb, family loves it. Ordered last month.",positive,train,the grocery item is superb family loves it ordered last month
+R0178,P049,Fashion,4,2026-08-03,"The fashion item is very good, works perfectly. Packaging was plain.",positive,train,the fashion item is very good works perfectly packaging was plain
+R0179,P033,Electronics,5,2026-11-08,"The electronics item is worth it, I would buy again. Delivery was quick.",positive,train,the electronics item is worth it i would buy again delivery was quick
+R0180,P068,Electronics,3,2026-11-24,"The electronics item is decent, some pros and cons.",neutral,train,the electronics item is decent some pros and cons
+R0181,P039,Fashion,2,2026-10-28,"The fashion item is okay, does the job. Packaging was plain.",negative,train,the fashion item is okay does the job packaging was plain
+R0182,P102,Grocery,2,2026-08-22,"The grocery item is not worth it, I want a refund. Packaging was plain.",negative,train,the grocery item is not worth it i want a refund packaging was plain
+R0183,P106,Electronics,2,2026-08-23,"The electronics item is disappointing, nothing like the photo. Packaging was plain.",negative,train,the electronics item is disappointing nothing like the photo packaging was plain
+R0184,P005,Beauty,3,2026-08-17,"The beauty item is okay, some pros and cons.",neutral,train,the beauty item is okay some pros and cons
+R0185,P021,Home,3,2026-04-24,"The home item is decent, as expected for the price. Packaging was plain.",neutral,train,the home item is decent as expected for the price packaging was plain
+R0186,P074,Grocery,4,2026-08-16,"The grocery item is superb, works perfectly. Ordered last month.",positive,train,the grocery item is superb works perfectly ordered last month
+R0187,P055,Home,3,2026-09-25,"The home item is fine, will see how it lasts.",neutral,train,the home item is fine will see how it lasts
+R0188,P070,Beauty,3,2026-01-21,"The beauty item is fine, as expected for the price.",neutral,train,the beauty item is fine as expected for the price
+R0189,P016,Electronics,5,2026-06-19,"The electronics item is great, family loves it.",positive,train,the electronics item is great family loves it
+R0190,P104,Grocery,5,2026-03-20,"The grocery item is very good, I would buy again. Delivery was quick.",positive,train,the grocery item is very good i would buy again delivery was quick
+R0191,P049,Beauty,5,2026-04-21,"The beauty item is worth it, works perfectly.",positive,train,the beauty item is worth it works perfectly
+R0192,P072,Fashion,3,2026-11-04,"The fashion item is decent, some pros and cons. Delivery was quick.",neutral,train,the fashion item is decent some pros and cons delivery was quick
+R0193,P007,Home,1,2026-03-05,"The home item is poor, arrived damaged. Packaging was plain.",negative,train,the home item is poor arrived damaged packaging was plain
+R0194,P010,Beauty,2,2026-04-25,"The beauty item is terrible, I want a refund. Delivery was quick.",negative,train,the beauty item is terrible i want a refund delivery was quick
+R0195,P078,Fashion,5,2026-06-03,"The fashion item is excellent, I would buy again.",positive,train,the fashion item is excellent i would buy again
+R0196,P089,Beauty,5,2026-08-21,"The beauty item is superb, I would buy again. Packaging was plain.",positive,train,the beauty item is superb i would buy again packaging was plain
+R0197,P093,Home,5,2026-04-20,"The home item is great, works perfectly. Ordered last month.",positive,train,the home item is great works perfectly ordered last month
+R0198,P037,Beauty,2,2026-11-25,"The beauty item is terrible, nothing like the photo. Ordered last month.",negative,train,the beauty item is terrible nothing like the photo ordered last month
+R0199,P097,Fashion,4,2026-10-23,"The fashion item is excellent, family loves it. Delivery was quick.",positive,train,the fashion item is excellent family loves it delivery was quick
+R0200,P047,Electronics,1,2026-11-06,"The electronics item is disappointing, I want a refund. Delivery was quick.",negative,train,the electronics item is disappointing i want a refund delivery was quick
+R0201,P107,Beauty,2,2026-10-01,"The beauty item is terrible, arrived damaged. Ordered last month.",negative,train,the beauty item is terrible arrived damaged ordered last month
+R0202,P097,Electronics,4,2026-09-23,"The electronics item is very good, family loves it. Ordered last month.",positive,train,the electronics item is very good family loves it ordered last month
+R0203,P097,Grocery,2,2026-08-24,"The grocery item is not worth it, I want a refund. Packaging was plain.",negative,train,the grocery item is not worth it i want a refund packaging was plain
+R0204,P087,Beauty,5,2026-06-27,"The beauty item is very good, works perfectly. Delivery was quick.",positive,train,the beauty item is very good works perfectly delivery was quick
+R0205,P119,Grocery,1,2026-09-20,"The grocery item is terrible, stopped working.",negative,train,the grocery item is terrible stopped working
+R0206,P060,Grocery,1,2026-11-07,"The grocery item is terrible, stopped working. Packaging was plain.",negative,train,the grocery item is terrible stopped working packaging was plain
+R0207,P011,Home,4,2026-08-18,"The home item is superb, family loves it. Ordered last month.",positive,train,the home item is superb family loves it ordered last month
+R0208,P036,Home,5,2026-04-04,"The home item is worth it, family loves it. Ordered last month.",positive,train,the home item is worth it family loves it ordered last month
+R0209,P105,Electronics,3,2026-04-21,"The electronics item is fine, as expected for the price.",neutral,train,the electronics item is fine as expected for the price
+R0210,P099,Grocery,4,2026-10-14,"The grocery item is great, exactly as described. Ordered last month.",positive,train,the grocery item is great exactly as described ordered last month
+R0211,P105,Grocery,5,2026-09-20,"The grocery item is excellent, exactly as described. Delivery was quick.",positive,train,the grocery item is excellent exactly as described delivery was quick
+R0212,P020,Fashion,2,2026-10-08,"The fashion item is terrible, nothing like the photo. Delivery was quick.",negative,train,the fashion item is terrible nothing like the photo delivery was quick
+R0213,P027,Grocery,2,2026-04-08,"The grocery item is disappointing, stopped working. Delivery was quick.",negative,train,the grocery item is disappointing stopped working delivery was quick
+R0214,P053,Beauty,2,2026-10-25,"The beauty item is not worth it, I want a refund. Delivery was quick.",negative,train,the beauty item is not worth it i want a refund delivery was quick
+R0215,P044,Electronics,2,2026-06-16,"The electronics item is very bad, stopped working. Packaging was plain.",negative,train,the electronics item is very bad stopped working packaging was plain
+R0216,P106,Electronics,2,2026-03-11,"The electronics item is very bad, I want a refund.",negative,train,the electronics item is very bad i want a refund
+R0217,P051,Grocery,5,2026-09-01,"The grocery item is excellent, family loves it. Packaging was plain.",positive,train,the grocery item is excellent family loves it packaging was plain
+R0218,P085,Electronics,5,2026-08-23,"The electronics item is excellent, works perfectly. Ordered last month.",positive,train,the electronics item is excellent works perfectly ordered last month
+R0219,P060,Fashion,3,2026-10-26,"The fashion item is average, some pros and cons.",neutral,train,the fashion item is average some pros and cons
+R0220,P062,Grocery,3,2026-01-06,"The grocery item is decent, some pros and cons. Ordered last month.",neutral,train,the grocery item is decent some pros and cons ordered last month
+R0221,P106,Electronics,2,2026-10-14,"The electronics item is very bad, nothing like the photo. Packaging was plain.",negative,train,the electronics item is very bad nothing like the photo packaging was plain
+R0222,P038,Grocery,1,2026-03-13,"The grocery item is disappointing, arrived damaged.",negative,train,the grocery item is disappointing arrived damaged
+R0223,P033,Grocery,2,2026-10-19,"The grocery item is disappointing, I want a refund. Packaging was plain.",negative,train,the grocery item is disappointing i want a refund packaging was plain
+R0224,P038,Fashion,4,2026-04-15,"The fashion item is very good, exactly as described. Ordered last month.",positive,train,the fashion item is very good exactly as described ordered last month
+R0225,P050,Grocery,3,2026-05-12,"The grocery item is fine, will see how it lasts. Delivery was quick.",neutral,train,the grocery item is fine will see how it lasts delivery was quick
+R0226,P074,Fashion,2,2026-02-01,"The fashion item is poor, stopped working.",negative,train,the fashion item is poor stopped working
+R0227,P050,Fashion,2,2026-01-02,"The fashion item is great, I would buy again.",negative,train,the fashion item is great i would buy again
+R0228,P001,Electronics,3,2026-06-08,"The electronics item is fine, will see how it lasts.",neutral,train,the electronics item is fine will see how it lasts
+R0229,P028,Electronics,5,2026-11-17,"The electronics item is great, works perfectly. Delivery was quick.",positive,train,the electronics item is great works perfectly delivery was quick
+R0230,P019,Electronics,5,2026-05-04,"The electronics item is worth it, family loves it.",positive,train,the electronics item is worth it family loves it
+R0231,P059,Electronics,4,2026-03-21,"The electronics item is very good, works perfectly. Packaging was plain.",positive,train,the electronics item is very good works perfectly packaging was plain
+R0232,P103,Electronics,3,2026-01-08,"The electronics item is okay, does the job.",neutral,train,the electronics item is okay does the job
+R0233,P097,Home,3,2026-10-16,"The home item is nothing special, some pros and cons.",neutral,train,the home item is nothing special some pros and cons
+R0234,P112,Beauty,4,2026-04-03,"The beauty item is great, family loves it.",positive,train,the beauty item is great family loves it
+R0235,P114,Fashion,2,2026-06-25,"The fashion item is poor, stopped working. Ordered last month.",negative,train,the fashion item is poor stopped working ordered last month
+R0236,P027,Beauty,1,2026-01-19,"The beauty item is very bad, nothing like the photo. Packaging was plain.",negative,train,the beauty item is very bad nothing like the photo packaging was plain
+R0237,P034,Grocery,4,2026-01-17,"The grocery item is superb, I would buy again. Ordered last month.",positive,train,the grocery item is superb i would buy again ordered last month
+R0238,P079,Fashion,4,2026-10-10,"The fashion item is superb, family loves it. Delivery was quick.",positive,train,the fashion item is superb family loves it delivery was quick
+R0239,P007,Beauty,4,2026-09-11,"The beauty item is great, family loves it. Packaging was plain.",positive,train,the beauty item is great family loves it packaging was plain
+R0240,P056,Fashion,5,2026-06-17,"The fashion item is worth it, I would buy again. Ordered last month.",positive,train,the fashion item is worth it i would buy again ordered last month
+R0241,P089,Electronics,3,2026-06-19,"The electronics item is fine, some pros and cons. Ordered last month.",neutral,train,the electronics item is fine some pros and cons ordered last month
+R0242,P012,Home,1,2026-05-16,"The home item is disappointing, stopped working. Delivery was quick.",negative,train,the home item is disappointing stopped working delivery was quick
+R0243,P008,Fashion,5,2026-04-27,"The fashion item is worth it, works perfectly. Packaging was plain.",positive,train,the fashion item is worth it works perfectly packaging was plain
+R0244,P090,Beauty,1,2026-05-25,"The beauty item is poor, I want a refund. Ordered last month.",negative,train,the beauty item is poor i want a refund ordered last month
+R0245,P055,Fashion,3,2026-03-15,"The fashion item is average, does the job. Ordered last month.",neutral,train,the fashion item is average does the job ordered last month
+R0246,P086,Grocery,5,2026-04-20,"The grocery item is excellent, I would buy again.",positive,train,the grocery item is excellent i would buy again
+R0247,P094,Home,4,2026-06-25,"The home item is worth it, exactly as described.",positive,train,the home item is worth it exactly as described
+R0248,P117,Electronics,5,2026-08-06,"The electronics item is worth it, exactly as described.",positive,train,the electronics item is worth it exactly as described
+R0249,P062,Electronics,2,2026-07-27,"The electronics item is not worth it, stopped working. Ordered last month.",negative,train,the electronics item is not worth it stopped working ordered last month
+R0250,P094,Fashion,1,2026-07-06,"The fashion item is poor, stopped working. Packaging was plain.",negative,train,the fashion item is poor stopped working packaging was plain
+R0251,P094,Electronics,2,2026-09-03,"The electronics item is not worth it, nothing like the photo. Packaging was plain.",negative,train,the electronics item is not worth it nothing like the photo packaging was plain
+R0252,P090,Grocery,4,2026-10-25,"The grocery item is great, exactly as described.",positive,train,the grocery item is great exactly as described
+R0253,P014,Beauty,2,2026-02-16,"The beauty item is disappointing, nothing like the photo. Delivery was quick.",negative,train,the beauty item is disappointing nothing like the photo delivery was quick
+R0254,P010,Fashion,4,2026-11-18,"The fashion item is superb, family loves it. Ordered last month.",positive,train,the fashion item is superb family loves it ordered last month
+R0255,P083,Electronics,4,2026-07-20,"The electronics item is excellent, I would buy again. Packaging was plain.",positive,train,the electronics item is excellent i would buy again packaging was plain
+R0256,P063,Home,4,2026-01-06,"The home item is very good, I would buy again. Delivery was quick.",positive,train,the home item is very good i would buy again delivery was quick
+R0257,P022,Fashion,4,2026-06-02,"The fashion item is great, works perfectly. Ordered last month.",positive,train,the fashion item is great works perfectly ordered last month
+R0258,P059,Home,2,2026-03-06,"The home item is poor, stopped working. Packaging was plain.",negative,train,the home item is poor stopped working packaging was plain
+R0259,P095,Beauty,4,2026-01-12,"The beauty item is great, exactly as described. Ordered last month.",positive,train,the beauty item is great exactly as described ordered last month
+R0260,P026,Beauty,1,2026-02-25,"The beauty item is disappointing, I want a refund. Delivery was quick.",negative,train,the beauty item is disappointing i want a refund delivery was quick
+R0261,P007,Grocery,5,2026-11-09,"The grocery item is disappointing, stopped working. Delivery was quick.",positive,train,the grocery item is disappointing stopped working delivery was quick
+R0262,P052,Fashion,5,2026-03-21,"The fashion item is great, works perfectly.",positive,train,the fashion item is great works perfectly
+R0263,P053,Grocery,2,2026-05-08,"The grocery item is poor, nothing like the photo.",negative,train,the grocery item is poor nothing like the photo
+R0264,P061,Electronics,5,2026-02-08,"The electronics item is very good, works perfectly. Ordered last month.",positive,train,the electronics item is very good works perfectly ordered last month
+R0265,P072,Beauty,4,2026-03-19,"The beauty item is great, family loves it.",positive,train,the beauty item is great family loves it
+R0266,P001,Home,4,2026-07-08,"The home item is superb, works perfectly. Ordered last month.",positive,train,the home item is superb works perfectly ordered last month
+R0267,P037,Grocery,4,2026-05-23,"The grocery item is great, I would buy again.",positive,train,the grocery item is great i would buy again
+R0268,P050,Home,5,2026-10-15,"The home item is superb, works perfectly.",positive,train,the home item is superb works perfectly
+R0269,P054,Fashion,4,2026-02-14,"The fashion item is great, family loves it.",positive,train,the fashion item is great family loves it
+R0270,P107,Home,2,2026-06-04,"The home item is disappointing, arrived damaged. Delivery was quick.",negative,train,the home item is disappointing arrived damaged delivery was quick
+R0271,P118,Beauty,3,2026-07-23,"The beauty item is decent, some pros and cons. Packaging was plain.",neutral,train,the beauty item is decent some pros and cons packaging was plain
+R0272,P022,Home,3,2026-04-25,"The home item is decent, as expected for the price. Packaging was plain.",neutral,train,the home item is decent as expected for the price packaging was plain
+R0273,P066,Fashion,1,2026-08-27,"The fashion item is not worth it, nothing like the photo. Packaging was plain.",negative,train,the fashion item is not worth it nothing like the photo packaging was plain
+R0274,P092,Grocery,3,2026-10-15,"The grocery item is fine, does the job. Delivery was quick.",neutral,train,the grocery item is fine does the job delivery was quick
+R0275,P030,Beauty,5,2026-11-06,"The beauty item is superb, exactly as described. Ordered last month.",positive,train,the beauty item is superb exactly as described ordered last month
+R0276,P078,Fashion,3,2026-08-17,"The fashion item is nothing special, some pros and cons. Delivery was quick.",neutral,train,the fashion item is nothing special some pros and cons delivery was quick
+R0277,P080,Fashion,5,2026-10-14,"The fashion item is very good, exactly as described. Delivery was quick.",positive,train,the fashion item is very good exactly as described delivery was quick
+R0278,P113,Electronics,5,2026-02-17,"The electronics item is great, exactly as described.",positive,train,the electronics item is great exactly as described
+R0279,P048,Home,5,2026-05-26,"The home item is very good, family loves it. Ordered last month.",positive,train,the home item is very good family loves it ordered last month
+R0280,P046,Electronics,1,2026-05-02,"The electronics item is terrible, I want a refund. Packaging was plain.",negative,train,the electronics item is terrible i want a refund packaging was plain
+R0281,P001,Beauty,4,2026-06-07,"The beauty item is excellent, family loves it. Ordered last month.",positive,train,the beauty item is excellent family loves it ordered last month
+R0282,P111,Grocery,1,2026-09-20,"The grocery item is poor, stopped working. Delivery was quick.",negative,train,the grocery item is poor stopped working delivery was quick
+R0283,P058,Grocery,4,2026-05-16,"The grocery item is worth it, I would buy again. Packaging was plain.",positive,train,the grocery item is worth it i would buy again packaging was plain
+R0284,P033,Beauty,1,2026-06-13,"The beauty item is very bad, I want a refund. Delivery was quick.",negative,train,the beauty item is very bad i want a refund delivery was quick
+R0285,P027,Fashion,4,2026-04-15,"The fashion item is very good, I would buy again. Ordered last month.",positive,train,the fashion item is very good i would buy again ordered last month
+R0286,P120,Electronics,4,2026-10-12,"The electronics item is excellent, works perfectly.",positive,train,the electronics item is excellent works perfectly
+R0287,P102,Fashion,2,2026-08-25,"The fashion item is not worth it, I want a refund. Ordered last month.",negative,train,the fashion item is not worth it i want a refund ordered last month
+R0288,P064,Grocery,3,2026-03-21,"The grocery item is nothing special, does the job. Delivery was quick.",neutral,train,the grocery item is nothing special does the job delivery was quick
+R0289,P015,Fashion,3,2026-09-20,"The fashion item is fine, as expected for the price.",neutral,train,the fashion item is fine as expected for the price
+R0290,P099,Grocery,2,2026-02-05,"The grocery item is decent, does the job. Delivery was quick.",negative,train,the grocery item is decent does the job delivery was quick
+R0291,P018,Electronics,2,2026-09-10,"The electronics item is okay, some pros and cons. Delivery was quick.",negative,train,the electronics item is okay some pros and cons delivery was quick
+R0292,P064,Home,5,2026-01-23,"The home item is very good, works perfectly. Ordered last month.",positive,train,the home item is very good works perfectly ordered last month
+R0293,P033,Fashion,2,2026-05-17,"The fashion item is disappointing, nothing like the photo. Delivery was quick.",negative,train,the fashion item is disappointing nothing like the photo delivery was quick
+R0294,P056,Electronics,1,2026-05-28,"The electronics item is disappointing, arrived damaged. Ordered last month.",negative,train,the electronics item is disappointing arrived damaged ordered last month
+R0295,P030,Electronics,5,2026-09-26,"The electronics item is excellent, I would buy again. Ordered last month.",positive,train,the electronics item is excellent i would buy again ordered last month
+R0296,P034,Home,4,2026-09-19,"The home item is superb, family loves it. Delivery was quick.",positive,train,the home item is superb family loves it delivery was quick
+R0297,P114,Fashion,2,2026-03-19,"The fashion item is disappointing, arrived damaged. Ordered last month.",negative,train,the fashion item is disappointing arrived damaged ordered last month
+R0298,P108,Grocery,5,2026-04-13,"The grocery item is superb, I would buy again. Ordered last month.",positive,train,the grocery item is superb i would buy again ordered last month
+R0299,P095,Electronics,4,2026-07-18,"The electronics item is very good, family loves it.",positive,train,the electronics item is very good family loves it
+R0300,P089,Grocery,4,2026-07-18,"The grocery item is worth it, exactly as described.",positive,train,the grocery item is worth it exactly as described
+R0301,P107,Electronics,2,2026-01-07,"The electronics item is disappointing, arrived damaged. Ordered last month.",negative,train,the electronics item is disappointing arrived damaged ordered last month
+R0302,P081,Home,5,2026-11-24,"The home item is worth it, family loves it.",positive,train,the home item is worth it family loves it
+R0303,P105,Home,2,2026-05-05,"The home item is terrible, nothing like the photo. Delivery was quick.",negative,train,the home item is terrible nothing like the photo delivery was quick
+R0304,P102,Beauty,2,2026-10-08,"The beauty item is poor, I want a refund. Ordered last month.",negative,train,the beauty item is poor i want a refund ordered last month
+R0305,P062,Beauty,3,2026-08-21,"The beauty item is fine, as expected for the price.",neutral,train,the beauty item is fine as expected for the price
+R0306,P109,Home,2,2026-07-05,"The home item is very bad, I want a refund. Packaging was plain.",negative,train,the home item is very bad i want a refund packaging was plain
+R0307,P111,Fashion,2,2026-03-04,"The fashion item is terrible, nothing like the photo. Delivery was quick.",negative,train,the fashion item is terrible nothing like the photo delivery was quick
+R0308,P063,Grocery,3,2026-10-02,"The grocery item is nothing special, some pros and cons. Ordered last month.",neutral,train,the grocery item is nothing special some pros and cons ordered last month
+R0309,P050,Grocery,4,2026-06-06,"The grocery item is great, family loves it.",positive,train,the grocery item is great family loves it
+R0310,P011,Grocery,2,2026-05-11,"The grocery item is very bad, stopped working. Ordered last month.",negative,train,the grocery item is very bad stopped working ordered last month
+R0311,P117,Home,5,2026-03-20,"The home item is worth it, works perfectly.",positive,train,the home item is worth it works perfectly
+R0312,P004,Electronics,4,2026-08-26,"The electronics item is great, exactly as described. Ordered last month.",positive,train,the electronics item is great exactly as described ordered last month
+R0313,P011,Electronics,4,2026-07-18,"The electronics item is very good, works perfectly.",positive,train,the electronics item is very good works perfectly
+R0314,P005,Fashion,5,2026-05-27,"The fashion item is very good, family loves it. Packaging was plain.",positive,train,the fashion item is very good family loves it packaging was plain
+R0315,P037,Electronics,1,2026-05-04,"The electronics item is very bad, arrived damaged.",negative,train,the electronics item is very bad arrived damaged
+R0316,P015,Beauty,5,2026-06-26,"The beauty item is poor, nothing like the photo. Packaging was plain.",positive,train,the beauty item is poor nothing like the photo packaging was plain
+R0317,P052,Electronics,2,2026-06-13,"The electronics item is poor, stopped working.",negative,train,the electronics item is poor stopped working
+R0318,P118,Electronics,5,2026-01-05,"The electronics item is superb, family loves it. Packaging was plain.",positive,train,the electronics item is superb family loves it packaging was plain
+R0319,P048,Grocery,2,2026-08-11,"The grocery item is poor, stopped working. Delivery was quick.",negative,train,the grocery item is poor stopped working delivery was quick
+R0320,P035,Electronics,3,2026-05-12,"The electronics item is excellent, I would buy again. Delivery was quick.",neutral,train,the electronics item is excellent i would buy again delivery was quick
+R0321,P044,Grocery,4,2026-07-10,"The grocery item is worth it, I would buy again. Delivery was quick.",positive,train,the grocery item is worth it i would buy again delivery was quick
+R0322,P116,Fashion,3,2026-08-02,"The fashion item is average, does the job.",neutral,train,the fashion item is average does the job
+R0323,P012,Beauty,1,2026-11-10,"The beauty item is not worth it, arrived damaged.",negative,train,the beauty item is not worth it arrived damaged
+R0324,P096,Fashion,4,2026-02-21,"The fashion item is great, I would buy again. Ordered last month.",positive,train,the fashion item is great i would buy again ordered last month
+R0325,P036,Electronics,3,2026-09-23,"The electronics item is average, will see how it lasts. Packaging was plain.",neutral,train,the electronics item is average will see how it lasts packaging was plain
+R0326,P024,Beauty,1,2026-09-07,"The beauty item is disappointing, arrived damaged. Packaging was plain.",negative,train,the beauty item is disappointing arrived damaged packaging was plain
+R0327,P073,Electronics,5,2026-08-15,"The electronics item is excellent, works perfectly. Ordered last month.",positive,train,the electronics item is excellent works perfectly ordered last month
+R0328,P046,Electronics,3,2026-03-01,"The electronics item is average, does the job. Ordered last month.",neutral,train,the electronics item is average does the job ordered last month
+R0329,P051,Grocery,4,2026-01-23,"The grocery item is very good, family loves it. Ordered last month.",positive,train,the grocery item is very good family loves it ordered last month
+R0330,P079,Fashion,5,2026-04-20,"The fashion item is very good, I would buy again.",positive,train,the fashion item is very good i would buy again
+R0331,P069,Grocery,5,2026-04-22,"The grocery item is very good, exactly as described. Ordered last month.",positive,train,the grocery item is very good exactly as described ordered last month
+R0332,P030,Fashion,1,2026-08-20,"The fashion item is not worth it, nothing like the photo. Delivery was quick.",negative,train,the fashion item is not worth it nothing like the photo delivery was quick
+R0333,P100,Grocery,1,2026-01-27,"The grocery item is terrible, I want a refund.",negative,train,the grocery item is terrible i want a refund
+R0334,P111,Electronics,5,2026-03-02,"The electronics item is okay, does the job. Delivery was quick.",positive,train,the electronics item is okay does the job delivery was quick
+R0335,P099,Grocery,4,2026-11-01,"The grocery item is excellent, works perfectly. Packaging was plain.",positive,train,the grocery item is excellent works perfectly packaging was plain
+R0336,P088,Grocery,5,2026-06-27,"The grocery item is worth it, works perfectly. Ordered last month.",positive,train,the grocery item is worth it works perfectly ordered last month
+R0337,P048,Electronics,4,2026-09-07,"The electronics item is average, some pros and cons.",positive,train,the electronics item is average some pros and cons
+R0338,P014,Grocery,4,2026-02-19,"The grocery item is worth it, works perfectly. Packaging was plain.",positive,train,the grocery item is worth it works perfectly packaging was plain
+R0339,P051,Home,1,2026-08-18,"The home item is very bad, I want a refund. Delivery was quick.",negative,train,the home item is very bad i want a refund delivery was quick
+R0340,P106,Electronics,2,2026-02-02,"The electronics item is terrible, stopped working.",negative,train,the electronics item is terrible stopped working
+R0341,P074,Fashion,2,2026-03-17,"The fashion item is disappointing, nothing like the photo.",negative,train,the fashion item is disappointing nothing like the photo
+R0342,P023,Beauty,2,2026-04-07,"The beauty item is poor, stopped working.",negative,train,the beauty item is poor stopped working
+R0343,P067,Fashion,4,2026-01-05,"The fashion item is great, I would buy again. Delivery was quick.",positive,train,the fashion item is great i would buy again delivery was quick
+R0344,P068,Beauty,3,2026-08-24,"The beauty item is fine, will see how it lasts. Delivery was quick.",neutral,train,the beauty item is fine will see how it lasts delivery was quick
+R0345,P057,Home,5,2026-04-14,"The home item is very good, works perfectly.",positive,train,the home item is very good works perfectly
+R0346,P057,Home,3,2026-09-21,"The home item is average, will see how it lasts. Delivery was quick.",neutral,train,the home item is average will see how it lasts delivery was quick
+R0347,P041,Fashion,1,2026-05-07,"The fashion item is terrible, nothing like the photo. Packaging was plain.",negative,train,the fashion item is terrible nothing like the photo packaging was plain
+R0348,P059,Beauty,4,2026-10-23,"The beauty item is worth it, works perfectly.",positive,train,the beauty item is worth it works perfectly
+R0349,P081,Grocery,4,2026-09-28,"The grocery item is worth it, I would buy again.",positive,train,the grocery item is worth it i would buy again
+R0350,P101,Electronics,3,2026-07-07,"The electronics item is okay, does the job. Delivery was quick.",neutral,train,the electronics item is okay does the job delivery was quick
+R0351,P112,Electronics,1,2026-01-05,"The electronics item is disappointing, I want a refund. Packaging was plain.",negative,train,the electronics item is disappointing i want a refund packaging was plain
+R0352,P080,Beauty,3,2026-01-27,"The beauty item is fine, as expected for the price. Ordered last month.",neutral,train,the beauty item is fine as expected for the price ordered last month
+R0353,P051,Electronics,2,2026-11-17,"The electronics item is terrible, arrived damaged. Packaging was plain.",negative,train,the electronics item is terrible arrived damaged packaging was plain
+R0354,P007,Grocery,5,2026-03-04,"The grocery item is great, exactly as described. Ordered last month.",positive,train,the grocery item is great exactly as described ordered last month
+R0355,P030,Electronics,3,2026-04-13,"The electronics item is fine, will see how it lasts. Packaging was plain.",neutral,train,the electronics item is fine will see how it lasts packaging was plain
+R0356,P062,Beauty,4,2026-01-26,"The beauty item is great, family loves it. Ordered last month.",positive,train,the beauty item is great family loves it ordered last month
+R0357,P057,Home,4,2026-01-09,"The home item is very good, exactly as described. Delivery was quick.",positive,train,the home item is very good exactly as described delivery was quick
+R0358,P036,Electronics,5,2026-01-22,"The electronics item is worth it, works perfectly. Ordered last month.",positive,train,the electronics item is worth it works perfectly ordered last month
+R0359,P106,Fashion,3,2026-11-01,"The fashion item is decent, does the job. Packaging was plain.",neutral,train,the fashion item is decent does the job packaging was plain
+R0360,P019,Electronics,4,2026-07-21,"The electronics item is superb, family loves it.",positive,train,the electronics item is superb family loves it
+R0361,P032,Beauty,3,2026-09-02,"The beauty item is decent, as expected for the price. Ordered last month.",neutral,train,the beauty item is decent as expected for the price ordered last month
+R0362,P032,Grocery,3,2026-02-12,"The grocery item is okay, does the job. Ordered last month.",neutral,train,the grocery item is okay does the job ordered last month
+R0363,P079,Fashion,5,2026-09-05,"The fashion item is worth it, family loves it. Packaging was plain.",positive,train,the fashion item is worth it family loves it packaging was plain
+R0364,P033,Electronics,2,2026-03-07,"The electronics item is disappointing, I want a refund.",negative,train,the electronics item is disappointing i want a refund
+R0365,P069,Home,5,2026-03-03,"The home item is excellent, family loves it. Packaging was plain.",positive,train,the home item is excellent family loves it packaging was plain
+R0366,P054,Beauty,2,2026-07-10,"The beauty item is terrible, I want a refund. Delivery was quick.",negative,train,the beauty item is terrible i want a refund delivery was quick
+R0367,P093,Grocery,5,2026-01-03,"The grocery item is excellent, exactly as described. Delivery was quick.",positive,train,the grocery item is excellent exactly as described delivery was quick
+R0368,P051,Fashion,5,2026-09-09,"The fashion item is very good, exactly as described.",positive,train,the fashion item is very good exactly as described
+R0369,P079,Grocery,4,2026-04-03,"The grocery item is okay, will see how it lasts. Packaging was plain.",positive,train,the grocery item is okay will see how it lasts packaging was plain
+R0370,P010,Home,5,2026-01-20,"The home item is superb, I would buy again. Ordered last month.",positive,train,the home item is superb i would buy again ordered last month
+R0371,P110,Beauty,5,2026-09-08,"The beauty item is very good, family loves it. Packaging was plain.",positive,train,the beauty item is very good family loves it packaging was plain
+R0372,P120,Fashion,3,2026-03-15,"The fashion item is average, some pros and cons. Ordered last month.",neutral,train,the fashion item is average some pros and cons ordered last month
+R0373,P047,Beauty,4,2026-01-04,"The beauty item is great, works perfectly.",positive,train,the beauty item is great works perfectly
+R0374,P003,Home,3,2026-09-27,"The home item is average, as expected for the price. Packaging was plain.",neutral,train,the home item is average as expected for the price packaging was plain
+R0375,P115,Home,3,2026-11-28,"The home item is fine, does the job. Delivery was quick.",neutral,train,the home item is fine does the job delivery was quick
+R0376,P005,Fashion,5,2026-04-07,"The fashion item is worth it, I would buy again. Delivery was quick.",positive,train,the fashion item is worth it i would buy again delivery was quick
+R0377,P019,Electronics,4,2026-02-22,"The electronics item is great, works perfectly.",positive,train,the electronics item is great works perfectly
+R0378,P065,Home,5,2026-05-24,"The home item is very good, exactly as described. Ordered last month.",positive,train,the home item is very good exactly as described ordered last month
+R0379,P072,Home,2,2026-01-25,"The home item is terrible, nothing like the photo. Delivery was quick.",negative,train,the home item is terrible nothing like the photo delivery was quick
+R0380,P097,Fashion,4,2026-06-09,"The fashion item is excellent, I would buy again. Delivery was quick.",positive,train,the fashion item is excellent i would buy again delivery was quick
+R0381,P001,Electronics,3,2026-01-18,"The electronics item is decent, will see how it lasts. Ordered last month.",neutral,train,the electronics item is decent will see how it lasts ordered last month
+R0382,P027,Grocery,1,2026-08-04,"The grocery item is very bad, arrived damaged.",negative,train,the grocery item is very bad arrived damaged
+R0383,P017,Electronics,1,2026-05-20,"The electronics item is very bad, arrived damaged.",negative,train,the electronics item is very bad arrived damaged
+R0384,P039,Fashion,3,2026-02-13,"The fashion item is fine, will see how it lasts. Packaging was plain.",neutral,train,the fashion item is fine will see how it lasts packaging was plain
+R0385,P069,Fashion,1,2026-09-15,"The fashion item is poor, nothing like the photo. Packaging was plain.",negative,train,the fashion item is poor nothing like the photo packaging was plain
+R0386,P008,Fashion,5,2026-02-04,"The fashion item is very good, I would buy again.",positive,train,the fashion item is very good i would buy again
+R0387,P113,Home,5,2026-05-16,"The home item is worth it, works perfectly.",positive,train,the home item is worth it works perfectly
+R0388,P033,Electronics,5,2026-05-18,"The electronics item is very good, family loves it. Packaging was plain.",positive,train,the electronics item is very good family loves it packaging was plain
+R0389,P073,Grocery,4,2026-03-17,"The grocery item is very good, family loves it. Packaging was plain.",positive,train,the grocery item is very good family loves it packaging was plain
+R0390,P011,Home,3,2026-11-02,"The home item is okay, will see how it lasts. Delivery was quick.",neutral,train,the home item is okay will see how it lasts delivery was quick
+R0391,P035,Beauty,1,2026-07-13,"The beauty item is terrible, arrived damaged. Delivery was quick.",negative,train,the beauty item is terrible arrived damaged delivery was quick
+R0392,P032,Home,5,2026-05-06,"The home item is very good, I would buy again. Delivery was quick.",positive,train,the home item is very good i would buy again delivery was quick
+R0393,P043,Grocery,3,2026-01-04,"The grocery item is average, does the job. Ordered last month.",neutral,train,the grocery item is average does the job ordered last month
+R0394,P024,Home,1,2026-10-24,"The home item is poor, stopped working. Ordered last month.",negative,train,the home item is poor stopped working ordered last month
+R0395,P059,Home,1,2026-02-14,"The home item is disappointing, arrived damaged. Delivery was quick.",negative,train,the home item is disappointing arrived damaged delivery was quick
+R0396,P089,Electronics,3,2026-11-26,"The electronics item is nothing special, will see how it lasts. Delivery was quick.",neutral,train,the electronics item is nothing special will see how it lasts delivery was quick
+R0397,P014,Beauty,5,2026-10-06,"The beauty item is superb, family loves it. Packaging was plain.",positive,train,the beauty item is superb family loves it packaging was plain
+R0398,P096,Beauty,4,2026-11-03,"The beauty item is superb, family loves it. Packaging was plain.",positive,train,the beauty item is superb family loves it packaging was plain
+R0399,P036,Beauty,4,2026-09-20,"The beauty item is worth it, family loves it. Delivery was quick.",positive,train,the beauty item is worth it family loves it delivery was quick
+R0400,P033,Home,5,2026-03-12,"The home item is very good, works perfectly. Delivery was quick.",positive,train,the home item is very good works perfectly delivery was quick
+R0401,P059,Grocery,1,2026-09-17,"The grocery item is disappointing, nothing like the photo. Packaging was plain.",negative,train,the grocery item is disappointing nothing like the photo packaging was plain
+R0402,P023,Fashion,4,2026-11-09,"The fashion item is excellent, I would buy again.",positive,train,the fashion item is excellent i would buy again
+R0403,P107,Home,4,2026-08-20,"The home item is worth it, family loves it. Ordered last month.",positive,train,the home item is worth it family loves it ordered last month
+R0404,P071,Fashion,4,2026-11-18,"The fashion item is superb, family loves it. Ordered last month.",positive,train,the fashion item is superb family loves it ordered last month
+R0405,P116,Fashion,5,2026-05-20,"The fashion item is worth it, family loves it.",positive,train,the fashion item is worth it family loves it
+R0406,P106,Electronics,4,2026-05-25,"The electronics item is excellent, I would buy again. Ordered last month.",positive,train,the electronics item is excellent i would buy again ordered last month
+R0407,P083,Home,2,2026-07-24,"The home item is not worth it, nothing like the photo.",negative,train,the home item is not worth it nothing like the photo
+R0408,P048,Beauty,4,2026-11-16,"The beauty item is superb, works perfectly. Packaging was plain.",positive,train,the beauty item is superb works perfectly packaging was plain
+R0409,P019,Grocery,1,2026-09-11,"The grocery item is very bad, stopped working.",negative,train,the grocery item is very bad stopped working
+R0410,P035,Beauty,4,2026-01-08,"The beauty item is excellent, I would buy again.",positive,train,the beauty item is excellent i would buy again
+R0411,P062,Grocery,3,2026-07-01,"The grocery item is disappointing, arrived damaged. Packaging was plain.",neutral,train,the grocery item is disappointing arrived damaged packaging was plain
+R0412,P001,Home,1,2026-05-05,"The home item is poor, arrived damaged. Packaging was plain.",negative,train,the home item is poor arrived damaged packaging was plain
+R0413,P089,Beauty,1,2026-05-28,"The beauty item is disappointing, stopped working. Ordered last month.",negative,train,the beauty item is disappointing stopped working ordered last month
+R0414,P029,Home,2,2026-10-25,"The home item is very bad, stopped working. Packaging was plain.",negative,train,the home item is very bad stopped working packaging was plain
+R0415,P003,Home,3,2026-11-28,"The home item is fine, will see how it lasts. Packaging was plain.",neutral,train,the home item is fine will see how it lasts packaging was plain
+R0416,P024,Grocery,2,2026-10-14,"The grocery item is poor, arrived damaged. Delivery was quick.",negative,train,the grocery item is poor arrived damaged delivery was quick
+R0417,P065,Fashion,4,2026-08-23,"The fashion item is excellent, I would buy again. Delivery was quick.",positive,train,the fashion item is excellent i would buy again delivery was quick
+R0418,P060,Beauty,4,2026-10-11,"The beauty item is excellent, family loves it. Ordered last month.",positive,train,the beauty item is excellent family loves it ordered last month
+R0419,P090,Beauty,5,2026-11-09,"The beauty item is excellent, exactly as described. Packaging was plain.",positive,train,the beauty item is excellent exactly as described packaging was plain
+R0420,P120,Electronics,5,2026-11-18,"The electronics item is great, family loves it.",positive,train,the electronics item is great family loves it
+R0421,P043,Grocery,3,2026-09-10,"The grocery item is decent, will see how it lasts.",neutral,train,the grocery item is decent will see how it lasts
+R0422,P023,Fashion,4,2026-09-04,"The fashion item is excellent, family loves it.",positive,train,the fashion item is excellent family loves it
+R0423,P085,Fashion,5,2026-03-20,"The fashion item is very good, exactly as described. Ordered last month.",positive,train,the fashion item is very good exactly as described ordered last month
+R0424,P018,Home,2,2026-11-02,"The home item is poor, I want a refund. Packaging was plain.",negative,train,the home item is poor i want a refund packaging was plain
+R0425,P025,Home,1,2026-08-03,"The home item is disappointing, I want a refund.",negative,train,the home item is disappointing i want a refund
+R0426,P009,Home,2,2026-05-27,"The home item is terrible, stopped working.",negative,train,the home item is terrible stopped working
+R0427,P096,Beauty,2,2026-09-09,"The beauty item is disappointing, I want a refund. Packaging was plain.",negative,train,the beauty item is disappointing i want a refund packaging was plain
+R0428,P110,Electronics,1,2026-03-05,"The electronics item is terrible, arrived damaged. Packaging was plain.",negative,train,the electronics item is terrible arrived damaged packaging was plain
+R0429,P098,Grocery,5,2026-05-15,"The grocery item is very good, works perfectly.",positive,train,the grocery item is very good works perfectly
+R0430,P011,Beauty,5,2026-05-14,"The beauty item is excellent, works perfectly. Packaging was plain.",positive,train,the beauty item is excellent works perfectly packaging was plain
+R0431,P117,Beauty,4,2026-11-27,"The beauty item is superb, I would buy again.",positive,train,the beauty item is superb i would buy again
+R0432,P076,Electronics,4,2026-10-28,"The electronics item is worth it, exactly as described. Ordered last month.",positive,train,the electronics item is worth it exactly as described ordered last month
+R0433,P104,Home,1,2026-08-24,"The home item is very bad, nothing like the photo. Packaging was plain.",negative,train,the home item is very bad nothing like the photo packaging was plain
+R0434,P044,Grocery,4,2026-03-23,"The grocery item is worth it, family loves it. Packaging was plain.",positive,train,the grocery item is worth it family loves it packaging was plain
+R0435,P093,Home,4,2026-02-18,"The home item is great, works perfectly. Packaging was plain.",positive,train,the home item is great works perfectly packaging was plain
+R0436,P045,Home,2,2026-05-13,"The home item is disappointing, I want a refund. Ordered last month.",negative,train,the home item is disappointing i want a refund ordered last month
+R0437,P079,Grocery,4,2026-04-10,"The grocery item is excellent, exactly as described. Ordered last month.",positive,train,the grocery item is excellent exactly as described ordered last month
+R0438,P052,Home,1,2026-02-10,"The home item is not worth it, I want a refund. Ordered last month.",negative,train,the home item is not worth it i want a refund ordered last month
+R0439,P068,Beauty,2,2026-03-12,"The beauty item is very bad, nothing like the photo. Ordered last month.",negative,train,the beauty item is very bad nothing like the photo ordered last month
+R0440,P067,Electronics,2,2026-04-01,"The electronics item is very bad, arrived damaged. Delivery was quick.",negative,train,the electronics item is very bad arrived damaged delivery was quick
+R0441,P072,Home,5,2026-07-07,"The home item is superb, family loves it. Ordered last month.",positive,train,the home item is superb family loves it ordered last month
+R0442,P081,Grocery,4,2026-02-07,"The grocery item is superb, exactly as described.",positive,train,the grocery item is superb exactly as described
+R0443,P059,Home,5,2026-06-18,"The home item is great, family loves it. Ordered last month.",positive,train,the home item is great family loves it ordered last month
+R0444,P098,Electronics,2,2026-03-24,"The electronics item is not worth it, nothing like the photo.",negative,train,the electronics item is not worth it nothing like the photo
+R0445,P088,Grocery,4,2026-03-03,"The grocery item is very good, works perfectly. Ordered last month.",positive,train,the grocery item is very good works perfectly ordered last month
+R0446,P056,Grocery,5,2026-11-17,"The grocery item is superb, I would buy again. Ordered last month.",positive,train,the grocery item is superb i would buy again ordered last month
+R0447,P038,Fashion,2,2026-05-18,"The fashion item is terrible, I want a refund. Delivery was quick.",negative,train,the fashion item is terrible i want a refund delivery was quick
+R0448,P023,Fashion,5,2026-06-01,"The fashion item is very good, exactly as described. Ordered last month.",positive,train,the fashion item is very good exactly as described ordered last month
+R0449,P024,Beauty,5,2026-09-25,"The beauty item is superb, I would buy again. Ordered last month.",positive,train,the beauty item is superb i would buy again ordered last month
+R0450,P001,Beauty,4,2026-09-06,"The beauty item is great, I would buy again. Ordered last month.",positive,train,the beauty item is great i would buy again ordered last month
+R0451,P093,Home,1,2026-08-04,"The home item is poor, nothing like the photo.",negative,train,the home item is poor nothing like the photo
+R0452,P109,Beauty,1,2026-10-13,"The beauty item is poor, arrived damaged. Ordered last month.",negative,train,the beauty item is poor arrived damaged ordered last month
+R0453,P034,Grocery,2,2026-10-17,"The grocery item is very bad, nothing like the photo. Packaging was plain.",negative,train,the grocery item is very bad nothing like the photo packaging was plain
+R0454,P022,Grocery,3,2026-06-06,"The grocery item is nothing special, does the job. Packaging was plain.",neutral,train,the grocery item is nothing special does the job packaging was plain
+R0455,P011,Grocery,2,2026-10-22,"The grocery item is poor, stopped working. Ordered last month.",negative,train,the grocery item is poor stopped working ordered last month
+R0456,P101,Home,4,2026-09-20,"The home item is superb, exactly as described.",positive,train,the home item is superb exactly as described
+R0457,P075,Beauty,4,2026-06-05,"The beauty item is great, I would buy again. Packaging was plain.",positive,train,the beauty item is great i would buy again packaging was plain
+R0458,P113,Grocery,5,2026-05-28,"The grocery item is excellent, family loves it. Ordered last month.",positive,train,the grocery item is excellent family loves it ordered last month
+R0459,P020,Home,3,2026-10-23,"The home item is disappointing, stopped working.",neutral,train,the home item is disappointing stopped working
+R0460,P087,Home,5,2026-08-24,"The home item is superb, family loves it.",positive,train,the home item is superb family loves it
+R0461,P068,Home,4,2026-01-03,"The home item is excellent, works perfectly.",positive,train,the home item is excellent works perfectly
+R0462,P005,Electronics,5,2026-03-23,"The electronics item is great, family loves it. Ordered last month.",positive,train,the electronics item is great family loves it ordered last month
+R0463,P013,Home,3,2026-01-07,"The home item is decent, as expected for the price. Ordered last month.",neutral,train,the home item is decent as expected for the price ordered last month
+R0464,P095,Grocery,3,2026-03-17,"The grocery item is decent, as expected for the price. Delivery was quick.",neutral,train,the grocery item is decent as expected for the price delivery was quick
+R0465,P020,Home,2,2026-06-21,"The home item is terrible, I want a refund. Ordered last month.",negative,train,the home item is terrible i want a refund ordered last month
+R0466,P057,Home,4,2026-03-03,"The home item is excellent, I would buy again.",positive,train,the home item is excellent i would buy again
+R0467,P046,Electronics,1,2026-10-22,"The electronics item is terrible, stopped working. Ordered last month.",negative,train,the electronics item is terrible stopped working ordered last month
+R0468,P085,Electronics,3,2026-08-15,"The electronics item is decent, does the job. Ordered last month.",neutral,train,the electronics item is decent does the job ordered last month
+R0469,P096,Electronics,3,2026-01-20,"The electronics item is decent, will see how it lasts. Ordered last month.",neutral,train,the electronics item is decent will see how it lasts ordered last month
+R0470,P015,Electronics,5,2026-10-12,"The electronics item is excellent, works perfectly. Packaging was plain.",positive,train,the electronics item is excellent works perfectly packaging was plain
+R0471,P029,Beauty,1,2026-04-22,"The beauty item is disappointing, I want a refund.",negative,train,the beauty item is disappointing i want a refund
+R0472,P112,Electronics,5,2026-07-03,"The electronics item is great, I would buy again. Delivery was quick.",positive,train,the electronics item is great i would buy again delivery was quick
+R0473,P001,Fashion,3,2026-06-19,"The fashion item is okay, will see how it lasts. Packaging was plain.",neutral,train,the fashion item is okay will see how it lasts packaging was plain
+R0474,P085,Grocery,5,2026-01-11,"The grocery item is excellent, family loves it. Delivery was quick.",positive,train,the grocery item is excellent family loves it delivery was quick
+R0475,P035,Beauty,4,2026-04-12,"The beauty item is excellent, family loves it. Packaging was plain.",positive,train,the beauty item is excellent family loves it packaging was plain
+R0476,P107,Home,3,2026-10-07,"The home item is average, does the job. Delivery was quick.",neutral,train,the home item is average does the job delivery was quick
+R0477,P117,Grocery,3,2026-07-02,"The grocery item is average, will see how it lasts. Packaging was plain.",neutral,train,the grocery item is average will see how it lasts packaging was plain
+R0478,P073,Electronics,4,2026-06-10,"The electronics item is very good, I would buy again. Packaging was plain.",positive,train,the electronics item is very good i would buy again packaging was plain
+R0479,P052,Grocery,5,2026-04-20,"The grocery item is worth it, I would buy again.",positive,train,the grocery item is worth it i would buy again
+R0480,P092,Fashion,2,2026-06-20,"The fashion item is disappointing, nothing like the photo. Delivery was quick.",negative,train,the fashion item is disappointing nothing like the photo delivery was quick
+R0481,P086,Electronics,2,2026-10-23,"The electronics item is not worth it, stopped working.",negative,train,the electronics item is not worth it stopped working
+R0482,P058,Home,4,2026-05-01,"The home item is very good, works perfectly.",positive,train,the home item is very good works perfectly
+R0483,P037,Beauty,3,2026-04-10,"The beauty item is nothing special, will see how it lasts. Packaging was plain.",neutral,train,the beauty item is nothing special will see how it lasts packaging was plain
+R0484,P089,Fashion,5,2026-06-23,"The fashion item is excellent, works perfectly.",positive,train,the fashion item is excellent works perfectly
+R0485,P117,Grocery,5,2026-10-17,"The grocery item is worth it, exactly as described. Delivery was quick.",positive,train,the grocery item is worth it exactly as described delivery was quick
+R0486,P034,Grocery,5,2026-07-17,"The grocery item is superb, family loves it. Ordered last month.",positive,train,the grocery item is superb family loves it ordered last month
+R0487,P063,Electronics,3,2026-11-04,"The electronics item is okay, will see how it lasts. Delivery was quick.",neutral,train,the electronics item is okay will see how it lasts delivery was quick
+R0488,P087,Fashion,5,2026-07-03,"The fashion item is worth it, I would buy again. Delivery was quick.",positive,train,the fashion item is worth it i would buy again delivery was quick
+R0489,P098,Home,3,2026-06-10,"The home item is nothing special, will see how it lasts. Delivery was quick.",neutral,train,the home item is nothing special will see how it lasts delivery was quick
+R0490,P074,Fashion,5,2026-09-08,"The fashion item is great, I would buy again. Delivery was quick.",positive,train,the fashion item is great i would buy again delivery was quick
+R0491,P102,Grocery,2,2026-04-27,"The grocery item is great, family loves it. Ordered last month.",negative,train,the grocery item is great family loves it ordered last month
+R0492,P104,Beauty,1,2026-03-05,"The beauty item is very bad, nothing like the photo.",negative,train,the beauty item is very bad nothing like the photo
+R0493,P054,Home,5,2026-11-02,"The home item is great, family loves it. Packaging was plain.",positive,train,the home item is great family loves it packaging was plain
+R0494,P012,Home,4,2026-11-01,"The home item is superb, exactly as described. Packaging was plain.",positive,train,the home item is superb exactly as described packaging was plain
+R0495,P109,Grocery,3,2026-11-19,"The grocery item is fine, as expected for the price. Packaging was plain.",neutral,train,the grocery item is fine as expected for the price packaging was plain
+R0496,P089,Grocery,5,2026-06-12,"The grocery item is excellent, exactly as described.",positive,train,the grocery item is excellent exactly as described
+R0497,P094,Electronics,5,2026-11-28,"The electronics item is great, exactly as described. Packaging was plain.",positive,train,the electronics item is great exactly as described packaging was plain
+R0498,P047,Electronics,4,2026-03-12,"The electronics item is superb, exactly as described.",positive,train,the electronics item is superb exactly as described
+R0499,P037,Electronics,3,2026-09-01,"The electronics item is fine, does the job. Packaging was plain.",neutral,train,the electronics item is fine does the job packaging was plain
+R0500,P003,Fashion,4,2026-07-26,"The fashion item is worth it, works perfectly.",positive,train,the fashion item is worth it works perfectly
+R0501,P012,Grocery,3,2026-08-17,"The grocery item is okay, will see how it lasts. Ordered last month.",neutral,train,the grocery item is okay will see how it lasts ordered last month
+R0502,P056,Home,4,2026-05-10,"The home item is not worth it, nothing like the photo. Delivery was quick.",positive,train,the home item is not worth it nothing like the photo delivery was quick
+R0503,P073,Beauty,5,2026-05-17,"The beauty item is worth it, family loves it. Delivery was quick.",positive,train,the beauty item is worth it family loves it delivery was quick
+R0504,P043,Fashion,3,2026-09-03,"The fashion item is nothing special, as expected for the price.",neutral,train,the fashion item is nothing special as expected for the price
+R0505,P103,Grocery,1,2026-05-20,"The grocery item is not worth it, I want a refund. Delivery was quick.",negative,train,the grocery item is not worth it i want a refund delivery was quick
+R0506,P060,Grocery,4,2026-06-22,"The grocery item is great, exactly as described. Packaging was plain.",positive,train,the grocery item is great exactly as described packaging was plain
+R0507,P015,Beauty,3,2026-01-05,"The beauty item is okay, as expected for the price.",neutral,train,the beauty item is okay as expected for the price
+R0508,P031,Beauty,2,2026-11-01,"The beauty item is terrible, stopped working. Delivery was quick.",negative,train,the beauty item is terrible stopped working delivery was quick
+R0509,P026,Beauty,1,2026-05-19,"The beauty item is terrible, stopped working.",negative,train,the beauty item is terrible stopped working
+R0510,P044,Fashion,2,2026-05-20,"The fashion item is poor, nothing like the photo. Ordered last month.",negative,train,the fashion item is poor nothing like the photo ordered last month
+R0511,P058,Grocery,2,2026-04-12,"The grocery item is very bad, I want a refund. Packaging was plain.",negative,train,the grocery item is very bad i want a refund packaging was plain
+R0512,P090,Home,5,2026-06-26,"The home item is very good, family loves it. Delivery was quick.",positive,train,the home item is very good family loves it delivery was quick
+R0513,P096,Electronics,4,2026-06-08,"The electronics item is excellent, I would buy again. Ordered last month.",positive,train,the electronics item is excellent i would buy again ordered last month
+R0514,P018,Beauty,1,2026-02-21,"The beauty item is very bad, stopped working. Packaging was plain.",negative,train,the beauty item is very bad stopped working packaging was plain
+R0515,P023,Beauty,5,2026-02-08,"The beauty item is fine, as expected for the price. Ordered last month.",positive,train,the beauty item is fine as expected for the price ordered last month
+R0516,P115,Grocery,5,2026-06-27,"The grocery item is very good, exactly as described. Ordered last month.",positive,train,the grocery item is very good exactly as described ordered last month
+R0517,P079,Fashion,2,2026-02-20,"The fashion item is very bad, stopped working. Delivery was quick.",negative,train,the fashion item is very bad stopped working delivery was quick
+R0518,P089,Home,5,2026-04-28,"The home item is very good, family loves it. Packaging was plain.",positive,train,the home item is very good family loves it packaging was plain
+R0519,P103,Grocery,4,2026-11-24,"The grocery item is superb, I would buy again.",positive,train,the grocery item is superb i would buy again
+R0520,P082,Grocery,2,2026-04-26,"The grocery item is poor, nothing like the photo.",negative,train,the grocery item is poor nothing like the photo
+R0521,P085,Home,5,2026-02-16,"The home item is worth it, works perfectly. Delivery was quick.",positive,train,the home item is worth it works perfectly delivery was quick
+R0522,P100,Beauty,1,2026-11-10,"The beauty item is not worth it, arrived damaged.",negative,train,the beauty item is not worth it arrived damaged
+R0523,P083,Home,2,2026-01-17,"The home item is very bad, stopped working. Ordered last month.",negative,train,the home item is very bad stopped working ordered last month
+R0524,P092,Electronics,2,2026-07-27,"The electronics item is poor, I want a refund. Delivery was quick.",negative,train,the electronics item is poor i want a refund delivery was quick
+R0525,P119,Beauty,1,2026-05-02,"The beauty item is very bad, nothing like the photo. Ordered last month.",negative,train,the beauty item is very bad nothing like the photo ordered last month
+R0526,P015,Beauty,4,2026-10-11,"The beauty item is great, family loves it.",positive,train,the beauty item is great family loves it
+R0527,P092,Beauty,4,2026-09-11,"The beauty item is very good, exactly as described.",positive,train,the beauty item is very good exactly as described
+R0528,P061,Electronics,2,2026-01-18,"The electronics item is very bad, I want a refund.",negative,train,the electronics item is very bad i want a refund
+R0529,P054,Grocery,4,2026-03-06,"The grocery item is very good, works perfectly. Packaging was plain.",positive,train,the grocery item is very good works perfectly packaging was plain
+R0530,P039,Electronics,1,2026-07-10,"The electronics item is very bad, arrived damaged. Ordered last month.",negative,train,the electronics item is very bad arrived damaged ordered last month
+R0531,P089,Fashion,5,2026-11-03,"The fashion item is excellent, works perfectly. Ordered last month.",positive,train,the fashion item is excellent works perfectly ordered last month
+R0532,P116,Grocery,2,2026-08-20,"The grocery item is not worth it, nothing like the photo. Delivery was quick.",negative,train,the grocery item is not worth it nothing like the photo delivery was quick
+R0533,P027,Beauty,5,2026-07-21,"The beauty item is worth it, family loves it. Delivery was quick.",positive,train,the beauty item is worth it family loves it delivery was quick
+R0534,P066,Home,2,2026-09-24,"The home item is disappointing, nothing like the photo. Ordered last month.",negative,train,the home item is disappointing nothing like the photo ordered last month
+R0535,P034,Electronics,5,2026-11-10,"The electronics item is worth it, exactly as described. Ordered last month.",positive,train,the electronics item is worth it exactly as described ordered last month
+R0536,P037,Beauty,1,2026-04-28,"The beauty item is disappointing, nothing like the photo. Delivery was quick.",negative,train,the beauty item is disappointing nothing like the photo delivery was quick
+R0537,P001,Electronics,4,2026-05-01,"The electronics item is worth it, works perfectly.",positive,train,the electronics item is worth it works perfectly
+R0538,P062,Home,4,2026-09-28,"The home item is worth it, I would buy again.",positive,train,the home item is worth it i would buy again
+R0539,P069,Electronics,4,2026-07-11,"The electronics item is excellent, exactly as described.",positive,train,the electronics item is excellent exactly as described
+R0540,P066,Grocery,4,2026-01-18,"The grocery item is excellent, I would buy again. Packaging was plain.",positive,train,the grocery item is excellent i would buy again packaging was plain
+R0541,P068,Grocery,3,2026-04-15,"The grocery item is average, does the job. Packaging was plain.",neutral,train,the grocery item is average does the job packaging was plain
+R0542,P035,Fashion,1,2026-03-01,"The fashion item is not worth it, nothing like the photo. Packaging was plain.",negative,train,the fashion item is not worth it nothing like the photo packaging was plain
+R0543,P073,Grocery,1,2026-01-27,"The grocery item is very bad, arrived damaged. Delivery was quick.",negative,train,the grocery item is very bad arrived damaged delivery was quick
+R0544,P072,Fashion,4,2026-04-01,"The fashion item is excellent, exactly as described. Packaging was plain.",positive,train,the fashion item is excellent exactly as described packaging was plain
+R0545,P109,Beauty,3,2026-04-25,"The beauty item is nothing special, some pros and cons. Delivery was quick.",neutral,train,the beauty item is nothing special some pros and cons delivery was quick
+R0546,P094,Beauty,1,2026-05-17,"The beauty item is terrible, stopped working. Packaging was plain.",negative,train,the beauty item is terrible stopped working packaging was plain
+R0547,P098,Grocery,3,2026-03-23,"The grocery item is average, some pros and cons. Ordered last month.",neutral,train,the grocery item is average some pros and cons ordered last month
+R0548,P037,Grocery,1,2026-09-19,"The grocery item is disappointing, arrived damaged.",negative,train,the grocery item is disappointing arrived damaged
+R0549,P093,Electronics,5,2026-03-06,"The electronics item is very good, works perfectly. Delivery was quick.",positive,train,the electronics item is very good works perfectly delivery was quick
+R0550,P013,Home,2,2026-06-05,"The home item is poor, stopped working. Packaging was plain.",negative,train,the home item is poor stopped working packaging was plain
+R0551,P006,Electronics,5,2026-05-22,"The electronics item is superb, works perfectly. Ordered last month.",positive,train,the electronics item is superb works perfectly ordered last month
+R0552,P120,Home,5,2026-06-27,"The home item is superb, works perfectly. Packaging was plain.",positive,train,the home item is superb works perfectly packaging was plain
+R0553,P108,Home,3,2026-04-04,"The home item is average, as expected for the price.",neutral,train,the home item is average as expected for the price
+R0554,P013,Home,5,2026-09-16,"The home item is very good, exactly as described. Delivery was quick.",positive,train,the home item is very good exactly as described delivery was quick
+R0555,P013,Fashion,5,2026-07-01,"The fashion item is worth it, I would buy again. Packaging was plain.",positive,train,the fashion item is worth it i would buy again packaging was plain
+R0556,P071,Electronics,5,2026-02-15,"The electronics item is superb, works perfectly. Delivery was quick.",positive,train,the electronics item is superb works perfectly delivery was quick
+R0557,P007,Home,4,2026-09-02,"The home item is great, works perfectly. Packaging was plain.",positive,train,the home item is great works perfectly packaging was plain
+R0558,P014,Fashion,1,2026-03-15,"The fashion item is not worth it, arrived damaged. Packaging was plain.",negative,train,the fashion item is not worth it arrived damaged packaging was plain
+R0559,P072,Home,4,2026-08-09,"The home item is excellent, works perfectly. Ordered last month.",positive,train,the home item is excellent works perfectly ordered last month
+R0560,P084,Home,4,2026-02-23,"The home item is worth it, works perfectly. Delivery was quick.",positive,train,the home item is worth it works perfectly delivery was quick
+R0561,P053,Beauty,5,2026-10-02,"The beauty item is excellent, family loves it. Ordered last month.",positive,train,the beauty item is excellent family loves it ordered last month
+R0562,P094,Grocery,2,2026-08-06,"The grocery item is not worth it, stopped working. Ordered last month.",negative,train,the grocery item is not worth it stopped working ordered last month
+R0563,P046,Fashion,4,2026-07-05,"The fashion item is very good, exactly as described. Delivery was quick.",positive,train,the fashion item is very good exactly as described delivery was quick
+R0564,P025,Fashion,2,2026-09-18,"The fashion item is disappointing, arrived damaged. Ordered last month.",negative,train,the fashion item is disappointing arrived damaged ordered last month
+R0565,P116,Home,4,2026-04-05,"The home item is very good, family loves it. Packaging was plain.",positive,train,the home item is very good family loves it packaging was plain
+R0566,P009,Grocery,4,2026-05-03,"The grocery item is very good, exactly as described. Ordered last month.",positive,train,the grocery item is very good exactly as described ordered last month
+R0567,P093,Home,4,2026-02-17,"The home item is great, works perfectly. Ordered last month.",positive,train,the home item is great works perfectly ordered last month
+R0568,P083,Fashion,1,2026-04-05,"The fashion item is terrible, nothing like the photo. Packaging was plain.",negative,train,the fashion item is terrible nothing like the photo packaging was plain
+R0569,P052,Fashion,3,2026-10-17,"The fashion item is okay, will see how it lasts. Packaging was plain.",neutral,train,the fashion item is okay will see how it lasts packaging was plain
+R0570,P049,Fashion,5,2026-07-23,"The fashion item is superb, I would buy again.",positive,train,the fashion item is superb i would buy again
+R0571,P012,Beauty,4,2026-01-21,"The beauty item is worth it, I would buy again. Packaging was plain.",positive,train,the beauty item is worth it i would buy again packaging was plain
+R0572,P002,Beauty,5,2026-03-02,"The beauty item is excellent, I would buy again.",positive,train,the beauty item is excellent i would buy again
+R0573,P118,Fashion,2,2026-06-27,"The fashion item is very bad, arrived damaged.",negative,train,the fashion item is very bad arrived damaged
+R0574,P083,Fashion,4,2026-11-22,"The fashion item is worth it, family loves it. Packaging was plain.",positive,train,the fashion item is worth it family loves it packaging was plain
+R0575,P035,Electronics,5,2026-05-14,"The electronics item is worth it, I would buy again. Packaging was plain.",positive,train,the electronics item is worth it i would buy again packaging was plain
+R0576,P016,Home,4,2026-09-19,"The home item is great, I would buy again. Ordered last month.",positive,train,the home item is great i would buy again ordered last month
+R0577,P097,Grocery,5,2026-05-11,"The grocery item is worth it, exactly as described. Ordered last month.",positive,train,the grocery item is worth it exactly as described ordered last month
+R0578,P013,Home,3,2026-04-28,"The home item is nothing special, does the job. Delivery was quick.",neutral,train,the home item is nothing special does the job delivery was quick
+R0579,P098,Electronics,1,2026-03-10,"The electronics item is disappointing, I want a refund.",negative,train,the electronics item is disappointing i want a refund
+R0580,P106,Home,4,2026-01-05,"The home item is very good, exactly as described.",positive,train,the home item is very good exactly as described
+R0581,P005,Beauty,1,2026-02-19,"The beauty item is poor, stopped working.",negative,train,the beauty item is poor stopped working
+R0582,P091,Fashion,3,2026-05-11,"The fashion item is okay, does the job. Packaging was plain.",neutral,train,the fashion item is okay does the job packaging was plain
+R0583,P113,Beauty,4,2026-06-22,"The beauty item is very good, exactly as described.",positive,train,the beauty item is very good exactly as described
+R0584,P117,Electronics,4,2026-02-06,"The electronics item is very good, I would buy again.",positive,train,the electronics item is very good i would buy again
+R0585,P080,Fashion,2,2026-02-18,"The fashion item is poor, stopped working. Packaging was plain.",negative,train,the fashion item is poor stopped working packaging was plain
+R0586,P023,Home,4,2026-07-07,"The home item is great, works perfectly. Ordered last month.",positive,train,the home item is great works perfectly ordered last month
+R0587,P079,Electronics,4,2026-05-06,"The electronics item is very good, works perfectly.",positive,train,the electronics item is very good works perfectly
+R0588,P006,Fashion,5,2026-10-24,"The fashion item is very good, I would buy again.",positive,train,the fashion item is very good i would buy again
+R0589,P065,Fashion,4,2026-08-23,"The fashion item is worth it, I would buy again. Packaging was plain.",positive,train,the fashion item is worth it i would buy again packaging was plain
+R0590,P104,Fashion,1,2026-11-24,"The fashion item is terrible, arrived damaged. Delivery was quick.",negative,train,the fashion item is terrible arrived damaged delivery was quick
+R0591,P028,Grocery,5,2026-03-13,"The grocery item is excellent, exactly as described. Ordered last month.",positive,train,the grocery item is excellent exactly as described ordered last month
+R0592,P097,Electronics,1,2026-11-05,"The electronics item is not worth it, nothing like the photo.",negative,train,the electronics item is not worth it nothing like the photo
+R0593,P082,Home,5,2026-01-20,"The home item is excellent, works perfectly. Packaging was plain.",positive,train,the home item is excellent works perfectly packaging was plain
+R0594,P009,Home,5,2026-02-23,"The home item is worth it, family loves it. Delivery was quick.",positive,train,the home item is worth it family loves it delivery was quick
+R0595,P082,Fashion,1,2026-04-12,"The fashion item is not worth it, I want a refund. Ordered last month.",negative,train,the fashion item is not worth it i want a refund ordered last month
+R0596,P086,Fashion,5,2026-01-09,"The fashion item is very good, family loves it. Packaging was plain.",positive,train,the fashion item is very good family loves it packaging was plain
+R0597,P032,Fashion,3,2026-01-27,"The fashion item is decent, does the job.",neutral,train,the fashion item is decent does the job
+R0598,P024,Grocery,1,2026-02-03,"The grocery item is disappointing, stopped working. Ordered last month.",negative,train,the grocery item is disappointing stopped working ordered last month
+R0599,P036,Beauty,1,2026-09-10,"The beauty item is terrible, I want a refund. Packaging was plain.",negative,train,the beauty item is terrible i want a refund packaging was plain
+R0600,P101,Fashion,2,2026-03-15,"The fashion item is terrible, arrived damaged. Ordered last month.",negative,train,the fashion item is terrible arrived damaged ordered last month
+R0601,P019,Grocery,1,2026-10-16,"The grocery item is disappointing, arrived damaged. Delivery was quick.",negative,train,the grocery item is disappointing arrived damaged delivery was quick
+R0602,P119,Electronics,2,2026-05-05,"The electronics item is disappointing, I want a refund. Ordered last month.",negative,train,the electronics item is disappointing i want a refund ordered last month
+R0603,P020,Beauty,3,2026-05-21,"The beauty item is average, some pros and cons. Delivery was quick.",neutral,train,the beauty item is average some pros and cons delivery was quick
+R0604,P018,Home,3,2026-08-02,"The home item is decent, does the job. Packaging was plain.",neutral,train,the home item is decent does the job packaging was plain
+R0605,P066,Home,2,2026-10-25,"The home item is very bad, stopped working.",negative,train,the home item is very bad stopped working
+R0606,P057,Home,5,2026-08-12,"The home item is superb, I would buy again. Ordered last month.",positive,train,the home item is superb i would buy again ordered last month
+R0607,P029,Grocery,5,2026-06-01,"The grocery item is great, I would buy again. Ordered last month.",positive,train,the grocery item is great i would buy again ordered last month
+R0608,P011,Electronics,5,2026-09-01,"The electronics item is very good, family loves it.",positive,train,the electronics item is very good family loves it
+R0609,P059,Home,5,2026-11-13,"The home item is terrible, nothing like the photo. Packaging was plain.",positive,train,the home item is terrible nothing like the photo packaging was plain
+R0610,P003,Fashion,5,2026-07-09,"The fashion item is superb, exactly as described.",positive,train,the fashion item is superb exactly as described
+R0611,P081,Fashion,5,2026-02-01,"The fashion item is very good, exactly as described.",positive,train,the fashion item is very good exactly as described
+R0612,P072,Electronics,5,2026-06-11,"The electronics item is very good, exactly as described. Packaging was plain.",positive,train,the electronics item is very good exactly as described packaging was plain
+R0613,P053,Beauty,3,2026-08-22,"The beauty item is nothing special, some pros and cons. Ordered last month.",neutral,train,the beauty item is nothing special some pros and cons ordered last month
+R0614,P006,Home,2,2026-02-16,"The home item is not worth it, nothing like the photo. Ordered last month.",negative,train,the home item is not worth it nothing like the photo ordered last month
+R0615,P100,Home,3,2026-06-24,"The home item is average, some pros and cons.",neutral,train,the home item is average some pros and cons
+R0616,P024,Grocery,4,2026-05-16,"The grocery item is excellent, family loves it. Packaging was plain.",positive,train,the grocery item is excellent family loves it packaging was plain
+R0617,P091,Grocery,5,2026-06-14,"The grocery item is superb, works perfectly.",positive,train,the grocery item is superb works perfectly
+R0618,P110,Beauty,3,2026-01-07,"The beauty item is nothing special, as expected for the price. Ordered last month.",neutral,train,the beauty item is nothing special as expected for the price ordered last month
+R0619,P031,Beauty,4,2026-05-21,"The beauty item is great, I would buy again. Delivery was quick.",positive,train,the beauty item is great i would buy again delivery was quick
+R0620,P118,Beauty,5,2026-08-22,"The beauty item is excellent, exactly as described. Delivery was quick.",positive,train,the beauty item is excellent exactly as described delivery was quick
+R0621,P038,Electronics,5,2026-10-02,"The electronics item is great, family loves it.",positive,train,the electronics item is great family loves it
+R0622,P014,Grocery,4,2026-03-17,"The grocery item is superb, works perfectly. Delivery was quick.",positive,train,the grocery item is superb works perfectly delivery was quick
+R0623,P100,Fashion,3,2026-04-14,"The fashion item is average, does the job. Ordered last month.",neutral,train,the fashion item is average does the job ordered last month
+R0624,P032,Beauty,1,2026-09-24,"The beauty item is terrible, arrived damaged. Packaging was plain.",negative,train,the beauty item is terrible arrived damaged packaging was plain
+R0625,P021,Electronics,5,2026-04-10,"The electronics item is excellent, family loves it.",positive,train,the electronics item is excellent family loves it
+R0626,P112,Grocery,1,2026-01-07,"The grocery item is disappointing, arrived damaged. Packaging was plain.",negative,train,the grocery item is disappointing arrived damaged packaging was plain
+R0627,P064,Home,3,2026-11-22,"The home item is fine, some pros and cons. Packaging was plain.",neutral,train,the home item is fine some pros and cons packaging was plain
+R0628,P033,Electronics,5,2026-06-02,"The electronics item is worth it, I would buy again. Ordered last month.",positive,train,the electronics item is worth it i would buy again ordered last month
+R0629,P061,Home,2,2026-02-04,"The home item is poor, arrived damaged. Packaging was plain.",negative,train,the home item is poor arrived damaged packaging was plain
+R0630,P001,Beauty,2,2026-01-04,"The beauty item is terrible, arrived damaged. Ordered last month.",negative,train,the beauty item is terrible arrived damaged ordered last month
+R0631,P013,Grocery,2,2026-07-21,"The grocery item is terrible, arrived damaged. Ordered last month.",negative,train,the grocery item is terrible arrived damaged ordered last month
+R0632,P104,Grocery,1,2026-06-24,"The grocery item is poor, stopped working. Delivery was quick.",negative,train,the grocery item is poor stopped working delivery was quick
+R0633,P091,Home,3,2026-03-10,"The home item is okay, does the job.",neutral,train,the home item is okay does the job
+R0634,P049,Fashion,4,2026-06-11,"The fashion item is very good, exactly as described.",positive,train,the fashion item is very good exactly as described
+R0635,P074,Home,3,2026-08-20,"The home item is decent, some pros and cons. Packaging was plain.",neutral,train,the home item is decent some pros and cons packaging was plain
+R0636,P084,Beauty,4,2026-04-12,"The beauty item is worth it, I would buy again. Packaging was plain.",positive,train,the beauty item is worth it i would buy again packaging was plain
+R0637,P087,Home,5,2026-11-21,"The home item is excellent, I would buy again.",positive,train,the home item is excellent i would buy again
+R0638,P050,Home,1,2026-06-05,"The home item is terrible, stopped working. Packaging was plain.",negative,train,the home item is terrible stopped working packaging was plain
+R0639,P062,Beauty,2,2026-02-01,"The beauty item is not worth it, nothing like the photo.",negative,train,the beauty item is not worth it nothing like the photo
+R0640,P033,Home,4,2026-10-09,"The home item is great, I would buy again. Ordered last month.",positive,train,the home item is great i would buy again ordered last month
+R0641,P026,Grocery,5,2026-03-18,"The grocery item is very good, exactly as described. Packaging was plain.",positive,train,the grocery item is very good exactly as described packaging was plain
+R0642,P021,Electronics,3,2026-07-06,"The electronics item is average, some pros and cons. Delivery was quick.",neutral,train,the electronics item is average some pros and cons delivery was quick
+R0643,P068,Home,3,2026-08-16,"The home item is fine, will see how it lasts.",neutral,train,the home item is fine will see how it lasts
+R0644,P109,Beauty,1,2026-07-15,"The beauty item is poor, I want a refund. Ordered last month.",negative,train,the beauty item is poor i want a refund ordered last month
+R0645,P117,Grocery,1,2026-06-09,"The grocery item is poor, nothing like the photo. Packaging was plain.",negative,train,the grocery item is poor nothing like the photo packaging was plain
+R0646,P041,Grocery,5,2026-06-16,"The grocery item is very good, family loves it.",positive,train,the grocery item is very good family loves it
+R0647,P060,Fashion,3,2026-06-01,"The fashion item is okay, will see how it lasts. Delivery was quick.",neutral,train,the fashion item is okay will see how it lasts delivery was quick
+R0648,P010,Grocery,1,2026-11-05,"The grocery item is not worth it, I want a refund. Delivery was quick.",negative,train,the grocery item is not worth it i want a refund delivery was quick
+R0649,P008,Beauty,5,2026-04-25,"The beauty item is excellent, works perfectly. Packaging was plain.",positive,train,the beauty item is excellent works perfectly packaging was plain
+R0650,P063,Beauty,2,2026-09-27,"The beauty item is fine, does the job. Delivery was quick.",negative,train,the beauty item is fine does the job delivery was quick
+R0651,P018,Electronics,4,2026-05-12,"The electronics item is superb, exactly as described. Delivery was quick.",positive,train,the electronics item is superb exactly as described delivery was quick
+R0652,P116,Beauty,4,2026-09-23,"The beauty item is very good, works perfectly.",positive,train,the beauty item is very good works perfectly
+R0653,P118,Electronics,2,2026-07-09,"The electronics item is poor, nothing like the photo.",negative,train,the electronics item is poor nothing like the photo
+R0654,P025,Grocery,1,2026-07-12,"The grocery item is terrible, arrived damaged. Delivery was quick.",negative,train,the grocery item is terrible arrived damaged delivery was quick
+R0655,P025,Electronics,5,2026-05-07,"The electronics item is very good, works perfectly.",positive,train,the electronics item is very good works perfectly
+R0656,P106,Grocery,4,2026-10-19,"The grocery item is great, family loves it.",positive,train,the grocery item is great family loves it
+R0657,P052,Beauty,1,2026-10-25,"The beauty item is very bad, I want a refund. Delivery was quick.",negative,train,the beauty item is very bad i want a refund delivery was quick
+R0658,P118,Grocery,5,2026-01-13,"The grocery item is worth it, I would buy again. Ordered last month.",positive,train,the grocery item is worth it i would buy again ordered last month
+R0659,P106,Home,1,2026-05-06,"The home item is not worth it, stopped working. Delivery was quick.",negative,train,the home item is not worth it stopped working delivery was quick
+R0660,P075,Home,5,2026-06-05,"The home item is worth it, I would buy again. Delivery was quick.",positive,train,the home item is worth it i would buy again delivery was quick
+R0661,P089,Fashion,5,2026-03-12,"The fashion item is very good, I would buy again.",positive,train,the fashion item is very good i would buy again
+R0662,P012,Grocery,1,2026-09-24,"The grocery item is disappointing, nothing like the photo. Packaging was plain.",negative,train,the grocery item is disappointing nothing like the photo packaging was plain
+R0663,P040,Grocery,5,2026-05-10,"The grocery item is very good, family loves it. Delivery was quick.",positive,train,the grocery item is very good family loves it delivery was quick
+R0664,P010,Beauty,4,2026-06-08,"The beauty item is excellent, exactly as described. Ordered last month.",positive,train,the beauty item is excellent exactly as described ordered last month
+R0665,P020,Electronics,5,2026-09-13,"The electronics item is excellent, exactly as described. Packaging was plain.",positive,train,the electronics item is excellent exactly as described packaging was plain
+R0666,P022,Grocery,3,2026-07-08,"The grocery item is nothing special, as expected for the price. Ordered last month.",neutral,train,the grocery item is nothing special as expected for the price ordered last month
+R0667,P117,Electronics,5,2026-01-18,"The electronics item is great, exactly as described. Packaging was plain.",positive,train,the electronics item is great exactly as described packaging was plain
+R0668,P044,Home,2,2026-05-15,"The home item is very bad, stopped working.",negative,train,the home item is very bad stopped working
+R0669,P074,Beauty,1,2026-09-15,"The beauty item is disappointing, arrived damaged.",negative,train,the beauty item is disappointing arrived damaged
+R0670,P012,Grocery,4,2026-06-22,"The grocery item is worth it, family loves it. Ordered last month.",positive,train,the grocery item is worth it family loves it ordered last month
+R0671,P023,Grocery,2,2026-09-05,"The grocery item is very bad, stopped working.",negative,train,the grocery item is very bad stopped working
+R0672,P052,Beauty,4,2026-08-22,"The beauty item is very good, works perfectly. Ordered last month.",positive,train,the beauty item is very good works perfectly ordered last month
+R0673,P080,Grocery,4,2026-08-01,"The grocery item is worth it, works perfectly. Packaging was plain.",positive,train,the grocery item is worth it works perfectly packaging was plain
+R0674,P036,Grocery,2,2026-03-04,"The grocery item is terrible, stopped working. Delivery was quick.",negative,train,the grocery item is terrible stopped working delivery was quick
+R0675,P016,Beauty,4,2026-02-26,"The beauty item is excellent, family loves it. Packaging was plain.",positive,train,the beauty item is excellent family loves it packaging was plain
+R0676,P063,Electronics,3,2026-03-24,"The electronics item is decent, as expected for the price. Ordered last month.",neutral,train,the electronics item is decent as expected for the price ordered last month
+R0677,P045,Beauty,4,2026-08-05,"The beauty item is superb, exactly as described. Ordered last month.",positive,train,the beauty item is superb exactly as described ordered last month
+R0678,P017,Electronics,5,2026-04-19,"The electronics item is great, exactly as described. Ordered last month.",positive,train,the electronics item is great exactly as described ordered last month
+R0679,P065,Electronics,1,2026-04-18,"The electronics item is not worth it, I want a refund. Delivery was quick.",negative,train,the electronics item is not worth it i want a refund delivery was quick
+R0680,P086,Electronics,2,2026-11-07,"The electronics item is poor, nothing like the photo. Ordered last month.",negative,train,the electronics item is poor nothing like the photo ordered last month
+R0681,P081,Electronics,3,2026-03-12,"The electronics item is fine, as expected for the price. Packaging was plain.",neutral,train,the electronics item is fine as expected for the price packaging was plain
+R0682,P037,Home,4,2026-02-14,"The home item is great, exactly as described.",positive,train,the home item is great exactly as described
+R0683,P010,Home,1,2026-01-18,"The home item is poor, stopped working. Packaging was plain.",negative,train,the home item is poor stopped working packaging was plain
+R0684,P056,Fashion,4,2026-06-10,"The fashion item is great, works perfectly.",positive,train,the fashion item is great works perfectly
+R0685,P070,Beauty,1,2026-04-07,"The beauty item is not worth it, nothing like the photo. Packaging was plain.",negative,train,the beauty item is not worth it nothing like the photo packaging was plain
+R0686,P111,Beauty,2,2026-01-15,"The beauty item is terrible, stopped working. Packaging was plain.",negative,train,the beauty item is terrible stopped working packaging was plain
+R0687,P014,Fashion,4,2026-02-11,"The fashion item is great, family loves it. Packaging was plain.",positive,train,the fashion item is great family loves it packaging was plain
+R0688,P044,Electronics,2,2026-08-20,"The electronics item is terrible, nothing like the photo. Delivery was quick.",negative,train,the electronics item is terrible nothing like the photo delivery was quick
+R0689,P078,Fashion,4,2026-05-04,"The fashion item is great, works perfectly. Packaging was plain.",positive,train,the fashion item is great works perfectly packaging was plain
+R0690,P116,Grocery,4,2026-04-10,"The grocery item is very good, I would buy again.",positive,train,the grocery item is very good i would buy again
+R0691,P039,Electronics,4,2026-02-12,"The electronics item is very good, works perfectly. Packaging was plain.",positive,train,the electronics item is very good works perfectly packaging was plain
+R0692,P022,Electronics,1,2026-09-15,"The electronics item is disappointing, I want a refund. Packaging was plain.",negative,train,the electronics item is disappointing i want a refund packaging was plain
+R0693,P069,Grocery,1,2026-04-17,"The grocery item is disappointing, nothing like the photo.",negative,train,the grocery item is disappointing nothing like the photo
+R0694,P112,Beauty,3,2026-11-03,"The beauty item is decent, does the job. Ordered last month.",neutral,train,the beauty item is decent does the job ordered last month
+R0695,P032,Beauty,4,2026-06-13,"The beauty item is superb, exactly as described. Ordered last month.",positive,train,the beauty item is superb exactly as described ordered last month
+R0696,P064,Home,3,2026-06-21,"The home item is average, does the job.",neutral,train,the home item is average does the job
+R0697,P017,Fashion,3,2026-08-13,"The fashion item is average, will see how it lasts.",neutral,train,the fashion item is average will see how it lasts
+R0698,P096,Electronics,4,2026-11-08,"The electronics item is superb, I would buy again. Ordered last month.",positive,train,the electronics item is superb i would buy again ordered last month
+R0699,P023,Beauty,4,2026-08-16,"The beauty item is worth it, I would buy again. Packaging was plain.",positive,train,the beauty item is worth it i would buy again packaging was plain
+R0700,P021,Fashion,2,2026-02-18,"The fashion item is disappointing, stopped working. Packaging was plain.",negative,train,the fashion item is disappointing stopped working packaging was plain
+R0701,P012,Fashion,4,2026-01-01,"The fashion item is disappointing, I want a refund. Ordered last month.",positive,train,the fashion item is disappointing i want a refund ordered last month
+R0702,P073,Beauty,5,2026-10-04,"The beauty item is great, exactly as described. Packaging was plain.",positive,train,the beauty item is great exactly as described packaging was plain
+R0703,P059,Beauty,2,2026-03-11,"The beauty item is poor, arrived damaged. Packaging was plain.",negative,train,the beauty item is poor arrived damaged packaging was plain
+R0704,P028,Fashion,4,2026-09-22,"The fashion item is very good, family loves it. Packaging was plain.",positive,train,the fashion item is very good family loves it packaging was plain
+R0705,P052,Home,5,2026-03-19,"The home item is superb, works perfectly. Ordered last month.",positive,train,the home item is superb works perfectly ordered last month
+R0706,P055,Fashion,2,2026-05-11,"The fashion item is not worth it, I want a refund. Packaging was plain.",negative,train,the fashion item is not worth it i want a refund packaging was plain
+R0707,P066,Fashion,5,2026-10-04,"The fashion item is worth it, I would buy again. Ordered last month.",positive,train,the fashion item is worth it i would buy again ordered last month
+R0708,P013,Beauty,4,2026-06-07,"The beauty item is excellent, works perfectly. Delivery was quick.",positive,train,the beauty item is excellent works perfectly delivery was quick
+R0709,P042,Beauty,5,2026-05-17,"The beauty item is very bad, I want a refund. Ordered last month.",positive,train,the beauty item is very bad i want a refund ordered last month
+R0710,P080,Beauty,5,2026-05-28,"The beauty item is great, I would buy again. Delivery was quick.",positive,train,the beauty item is great i would buy again delivery was quick
+R0711,P022,Grocery,1,2026-09-04,"The grocery item is poor, arrived damaged. Packaging was plain.",negative,train,the grocery item is poor arrived damaged packaging was plain
+R0712,P113,Fashion,5,2026-10-23,"The fashion item is very good, works perfectly. Ordered last month.",positive,train,the fashion item is very good works perfectly ordered last month
+R0713,P103,Fashion,1,2026-11-27,"The fashion item is not worth it, stopped working. Packaging was plain.",negative,train,the fashion item is not worth it stopped working packaging was plain
+R0714,P067,Grocery,1,2026-10-14,"The grocery item is not worth it, nothing like the photo. Packaging was plain.",negative,train,the grocery item is not worth it nothing like the photo packaging was plain
+R0715,P066,Home,3,2026-05-06,"The home item is decent, will see how it lasts.",neutral,train,the home item is decent will see how it lasts
+R0716,P022,Fashion,1,2026-08-12,"The fashion item is disappointing, arrived damaged. Ordered last month.",negative,train,the fashion item is disappointing arrived damaged ordered last month
+R0717,P108,Electronics,2,2026-10-12,"The electronics item is very bad, nothing like the photo. Ordered last month.",negative,train,the electronics item is very bad nothing like the photo ordered last month
+R0718,P029,Fashion,3,2026-05-22,"The fashion item is fine, some pros and cons. Packaging was plain.",neutral,train,the fashion item is fine some pros and cons packaging was plain
+R0719,P069,Beauty,5,2026-03-26,"The beauty item is great, works perfectly. Packaging was plain.",positive,train,the beauty item is great works perfectly packaging was plain
+R0720,P009,Home,4,2026-04-10,"The home item is great, exactly as described. Delivery was quick.",positive,train,the home item is great exactly as described delivery was quick
+R0721,P119,Electronics,4,2026-10-26,"The electronics item is excellent, exactly as described. Ordered last month.",positive,train,the electronics item is excellent exactly as described ordered last month
+R0722,P004,Electronics,1,2026-03-23,"The electronics item is not worth it, I want a refund. Ordered last month.",negative,train,the electronics item is not worth it i want a refund ordered last month
+R0723,P118,Grocery,5,2026-06-17,"The grocery item is worth it, I would buy again. Ordered last month.",positive,train,the grocery item is worth it i would buy again ordered last month
+R0724,P090,Fashion,2,2026-04-26,"The fashion item is not worth it, nothing like the photo.",negative,train,the fashion item is not worth it nothing like the photo
+R0725,P017,Grocery,1,2026-04-16,"The grocery item is terrible, stopped working. Ordered last month.",negative,train,the grocery item is terrible stopped working ordered last month
+R0726,P005,Fashion,3,2026-08-14,"The fashion item is fine, does the job. Delivery was quick.",neutral,train,the fashion item is fine does the job delivery was quick
+R0727,P095,Electronics,2,2026-01-13,"The electronics item is poor, nothing like the photo. Delivery was quick.",negative,train,the electronics item is poor nothing like the photo delivery was quick
+R0728,P004,Electronics,5,2026-11-23,"The electronics item is great, works perfectly.",positive,train,the electronics item is great works perfectly
+R0729,P052,Beauty,4,2026-07-24,"The beauty item is great, I would buy again. Delivery was quick.",positive,train,the beauty item is great i would buy again delivery was quick
+R0730,P085,Beauty,5,2026-04-22,"The beauty item is worth it, exactly as described. Delivery was quick.",positive,train,the beauty item is worth it exactly as described delivery was quick
+R0731,P118,Grocery,3,2026-04-03,"The grocery item is okay, some pros and cons. Ordered last month.",neutral,train,the grocery item is okay some pros and cons ordered last month
+R0732,P083,Beauty,3,2026-07-15,"The beauty item is average, will see how it lasts. Ordered last month.",neutral,train,the beauty item is average will see how it lasts ordered last month
+R0733,P104,Fashion,5,2026-07-27,"The fashion item is great, family loves it. Ordered last month.",positive,train,the fashion item is great family loves it ordered last month
+R0734,P011,Beauty,4,2026-05-14,"The beauty item is worth it, works perfectly. Ordered last month.",positive,train,the beauty item is worth it works perfectly ordered last month
+R0735,P113,Fashion,5,2026-03-15,"The fashion item is great, works perfectly. Delivery was quick.",positive,train,the fashion item is great works perfectly delivery was quick
+R0736,P086,Beauty,5,2026-07-27,"The beauty item is excellent, family loves it.",positive,train,the beauty item is excellent family loves it
+R0737,P115,Home,2,2026-07-22,"The home item is not worth it, nothing like the photo. Packaging was plain.",negative,train,the home item is not worth it nothing like the photo packaging was plain
+R0738,P093,Grocery,5,2026-02-18,"The grocery item is superb, family loves it. Ordered last month.",positive,train,the grocery item is superb family loves it ordered last month
+R0739,P115,Beauty,4,2026-11-01,"The beauty item is disappointing, I want a refund. Ordered last month.",positive,train,the beauty item is disappointing i want a refund ordered last month
+R0740,P106,Fashion,5,2026-03-16,"The fashion item is very good, works perfectly. Packaging was plain.",positive,train,the fashion item is very good works perfectly packaging was plain
+R0741,P055,Electronics,4,2026-04-07,"The electronics item is very good, exactly as described. Packaging was plain.",positive,train,the electronics item is very good exactly as described packaging was plain
+R0742,P120,Home,5,2026-04-25,"The home item is worth it, exactly as described. Ordered last month.",positive,train,the home item is worth it exactly as described ordered last month
+R0743,P118,Grocery,1,2026-04-09,"The grocery item is poor, stopped working.",negative,train,the grocery item is poor stopped working
+R0744,P029,Fashion,4,2026-10-28,"The fashion item is excellent, I would buy again. Packaging was plain.",positive,train,the fashion item is excellent i would buy again packaging was plain
+R0745,P023,Fashion,2,2026-09-10,"The fashion item is terrible, nothing like the photo.",negative,train,the fashion item is terrible nothing like the photo
+R0746,P118,Electronics,5,2026-10-24,"The electronics item is very good, exactly as described. Delivery was quick.",positive,train,the electronics item is very good exactly as described delivery was quick
+R0747,P028,Fashion,4,2026-03-09,"The fashion item is disappointing, nothing like the photo.",positive,train,the fashion item is disappointing nothing like the photo
+R0748,P088,Electronics,4,2026-07-25,"The electronics item is excellent, works perfectly.",positive,train,the electronics item is excellent works perfectly
+R0749,P069,Electronics,4,2026-04-18,"The electronics item is great, I would buy again.",positive,train,the electronics item is great i would buy again
+R0750,P059,Electronics,5,2026-05-25,"The electronics item is superb, family loves it. Delivery was quick.",positive,train,the electronics item is superb family loves it delivery was quick
+R0751,P075,Home,5,2026-11-07,"The home item is worth it, family loves it. Delivery was quick.",positive,train,the home item is worth it family loves it delivery was quick
+R0752,P019,Grocery,5,2026-10-14,"The grocery item is worth it, I would buy again. Delivery was quick.",positive,train,the grocery item is worth it i would buy again delivery was quick
+R0753,P007,Home,5,2026-04-16,"The home item is superb, I would buy again. Packaging was plain.",positive,train,the home item is superb i would buy again packaging was plain
+R0754,P097,Grocery,5,2026-09-17,"The grocery item is worth it, exactly as described.",positive,train,the grocery item is worth it exactly as described
+R0755,P086,Home,5,2026-04-14,"The home item is worth it, I would buy again. Ordered last month.",positive,train,the home item is worth it i would buy again ordered last month
+R0756,P120,Home,4,2026-05-12,"The home item is excellent, exactly as described. Packaging was plain.",positive,train,the home item is excellent exactly as described packaging was plain
+R0757,P086,Home,5,2026-03-07,"The home item is very good, I would buy again.",positive,train,the home item is very good i would buy again
+R0758,P066,Fashion,4,2026-09-05,"The fashion item is very good, works perfectly. Packaging was plain.",positive,train,the fashion item is very good works perfectly packaging was plain
+R0759,P015,Beauty,1,2026-02-03,"The beauty item is very bad, nothing like the photo. Packaging was plain.",negative,train,the beauty item is very bad nothing like the photo packaging was plain
+R0760,P098,Electronics,4,2026-11-24,"The electronics item is worth it, I would buy again. Ordered last month.",positive,train,the electronics item is worth it i would buy again ordered last month
+R0761,P043,Home,4,2026-09-03,"The home item is excellent, family loves it. Ordered last month.",positive,train,the home item is excellent family loves it ordered last month
+R0762,P088,Beauty,4,2026-11-12,"The beauty item is very good, works perfectly. Packaging was plain.",positive,train,the beauty item is very good works perfectly packaging was plain
+R0763,P074,Beauty,1,2026-03-24,"The beauty item is terrible, arrived damaged. Ordered last month.",negative,train,the beauty item is terrible arrived damaged ordered last month
+R0764,P026,Home,2,2026-03-25,"The home item is disappointing, arrived damaged. Ordered last month.",negative,train,the home item is disappointing arrived damaged ordered last month
+R0765,P063,Home,3,2026-07-24,"The home item is fine, will see how it lasts. Ordered last month.",neutral,train,the home item is fine will see how it lasts ordered last month
+R0766,P037,Grocery,1,2026-05-06,"The grocery item is not worth it, stopped working. Delivery was quick.",negative,train,the grocery item is not worth it stopped working delivery was quick
+R0767,P100,Fashion,4,2026-03-12,"The fashion item is worth it, works perfectly.",positive,train,the fashion item is worth it works perfectly
+R0768,P023,Electronics,4,2026-05-17,"The electronics item is great, exactly as described. Delivery was quick.",positive,train,the electronics item is great exactly as described delivery was quick
+R0769,P085,Beauty,3,2026-06-09,"The beauty item is nothing special, as expected for the price. Delivery was quick.",neutral,train,the beauty item is nothing special as expected for the price delivery was quick
+R0770,P064,Electronics,4,2026-03-10,"The electronics item is great, works perfectly.",positive,train,the electronics item is great works perfectly
+R0771,P111,Grocery,3,2026-11-19,"The grocery item is decent, does the job.",neutral,train,the grocery item is decent does the job
+R0772,P089,Fashion,3,2026-06-19,"The fashion item is decent, does the job. Ordered last month.",neutral,train,the fashion item is decent does the job ordered last month
+R0773,P108,Beauty,3,2026-09-12,"The beauty item is okay, some pros and cons. Packaging was plain.",neutral,train,the beauty item is okay some pros and cons packaging was plain
+R0774,P081,Beauty,1,2026-01-22,"The beauty item is nothing special, will see how it lasts. Ordered last month.",negative,train,the beauty item is nothing special will see how it lasts ordered last month
+R0775,P109,Fashion,2,2026-10-17,"The fashion item is poor, nothing like the photo. Delivery was quick.",negative,train,the fashion item is poor nothing like the photo delivery was quick
+R0776,P030,Grocery,2,2026-08-09,"The grocery item is not worth it, arrived damaged. Packaging was plain.",negative,train,the grocery item is not worth it arrived damaged packaging was plain
+R0777,P018,Beauty,3,2026-04-13,"The beauty item is decent, some pros and cons. Ordered last month.",neutral,train,the beauty item is decent some pros and cons ordered last month
+R0778,P068,Electronics,3,2026-06-11,"The electronics item is nothing special, some pros and cons.",neutral,train,the electronics item is nothing special some pros and cons
+R0779,P002,Beauty,3,2026-10-07,"The beauty item is decent, does the job. Ordered last month.",neutral,train,the beauty item is decent does the job ordered last month
+R0780,P100,Fashion,5,2026-09-16,"The fashion item is great, works perfectly. Packaging was plain.",positive,train,the fashion item is great works perfectly packaging was plain
+R0781,P078,Beauty,4,2026-02-16,"The beauty item is very good, I would buy again. Ordered last month.",positive,train,the beauty item is very good i would buy again ordered last month
+R0782,P043,Grocery,4,2026-04-09,"The grocery item is great, family loves it. Ordered last month.",positive,train,the grocery item is great family loves it ordered last month
+R0783,P069,Grocery,4,2026-10-28,"The grocery item is superb, I would buy again. Ordered last month.",positive,train,the grocery item is superb i would buy again ordered last month
+R0784,P020,Grocery,5,2026-04-21,"The grocery item is worth it, I would buy again. Packaging was plain.",positive,train,the grocery item is worth it i would buy again packaging was plain
+R0785,P119,Grocery,4,2026-11-15,"The grocery item is worth it, I would buy again.",positive,train,the grocery item is worth it i would buy again
+R0786,P074,Home,3,2026-08-18,"The home item is average, as expected for the price. Ordered last month.",neutral,train,the home item is average as expected for the price ordered last month
+R0787,P114,Beauty,4,2026-09-25,"The beauty item is superb, exactly as described.",positive,train,the beauty item is superb exactly as described
+R0788,P008,Home,4,2026-01-20,"The home item is superb, I would buy again. Delivery was quick.",positive,train,the home item is superb i would buy again delivery was quick
+R0789,P064,Electronics,4,2026-09-23,"The electronics item is excellent, family loves it.",positive,train,the electronics item is excellent family loves it
+R0790,P064,Electronics,5,2026-06-01,"The electronics item is worth it, works perfectly. Packaging was plain.",positive,train,the electronics item is worth it works perfectly packaging was plain
+R0791,P097,Electronics,5,2026-10-18,"The electronics item is superb, family loves it. Delivery was quick.",positive,train,the electronics item is superb family loves it delivery was quick
+R0792,P017,Fashion,3,2026-08-27,"The fashion item is okay, some pros and cons. Packaging was plain.",neutral,train,the fashion item is okay some pros and cons packaging was plain
+R0793,P089,Electronics,4,2026-09-09,"The electronics item is very good, exactly as described. Packaging was plain.",positive,train,the electronics item is very good exactly as described packaging was plain
+R0794,P036,Electronics,4,2026-04-26,"The electronics item is excellent, exactly as described. Packaging was plain.",positive,train,the electronics item is excellent exactly as described packaging was plain
+R0795,P010,Beauty,4,2026-11-09,"The beauty item is worth it, exactly as described.",positive,train,the beauty item is worth it exactly as described
+R0796,P049,Beauty,3,2026-11-08,"The beauty item is fine, as expected for the price. Packaging was plain.",neutral,train,the beauty item is fine as expected for the price packaging was plain
+R0797,P107,Beauty,5,2026-06-08,"The beauty item is superb, works perfectly. Ordered last month.",positive,train,the beauty item is superb works perfectly ordered last month
+R0798,P092,Grocery,3,2026-11-12,"The grocery item is average, will see how it lasts.",neutral,train,the grocery item is average will see how it lasts
+R0799,P058,Grocery,5,2026-07-22,"The grocery item is worth it, I would buy again. Delivery was quick.",positive,train,the grocery item is worth it i would buy again delivery was quick
+R0800,P051,Grocery,3,2026-04-20,"The grocery item is decent, as expected for the price.",neutral,train,the grocery item is decent as expected for the price

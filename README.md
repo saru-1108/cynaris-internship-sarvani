@@ -274,3 +274,93 @@ Python, Pandas and Matplotlib.
 ### Dashboard Output
 
 ![Week 1 Data Summary Dashboard](docs/week1_output.png)
+
+---
+
+# RetailSense Pvt Ltd – Product Review Sentiment Analysis
+
+## Project Overview
+
+This project analyses 1,000 product reviews and classifies them into three sentiment categories:
+
+- Positive
+- Negative
+- Neutral
+
+The goal is to understand customer opinions and display sentiment patterns through an interactive Streamlit dashboard.
+
+## Dataset
+
+- Total reviews: 1,000
+- Training reviews: 800
+- Holdout reviews: 200
+- Sentiment classes: Positive, Negative and Neutral
+- Product categories: Beauty, Electronics, Fashion, Grocery and Home
+
+## Data Preprocessing
+
+The preprocessing steps include:
+
+- Removing missing and duplicate records.
+- Converting review text to lowercase.
+- Removing URLs and special characters.
+- Normalising whitespace.
+- Preparing the training dataset.
+
+## Machine Learning Model
+
+**Algorithm:** Logistic Regression
+
+**Feature Extraction:** TF-IDF Vectorizer
+
+**Model Parameters:**
+
+- Maximum features: 5,000
+- N-gram range: (1, 2)
+- Maximum iterations: 1,000
+
+## Model Evaluation
+
+| Metric                | Result |
+| --------------------- | -----: |
+| Holdout reviews       |    200 |
+| Accuracy              |    97% |
+| Correct predictions   |    194 |
+| Incorrect predictions |      6 |
+
+The model achieved 97% accuracy on the holdout dataset, exceeding the project target of 82%.
+
+**Evaluation note:** The holdout data contains repeated review texts, including two pairs with conflicting sentiment labels. These limitations should be considered when interpreting the result.
+
+## Streamlit Dashboard
+
+The interactive dashboard includes:
+
+- Overall sentiment summary.
+- Positive, negative and neutral review counts.
+- Sentiment distribution chart.
+- Sentiment breakdown by product category.
+- Monthly sentiment trends.
+- Product review table.
+
+### Dashboard Screenshots
+
+**Dashboard Overview**
+
+![Dashboard Overview](docs/dashboard_overview.png)
+
+**Sentiment Trends**
+
+![Dashboard Trends](docs/dashboard_trends.png)
+
+## Technologies Used
+
+Python, Pandas, NumPy, Scikit-learn, Streamlit, Plotly, Matplotlib and Git.
+
+## How to Run
+
+```bash
+python3 -m streamlit run ui/app.py
+```
+
+Open `http://localhost:8501` in your browser to view the dashboard.

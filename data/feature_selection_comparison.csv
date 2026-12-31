@@ -1,0 +1,6 @@
+Rank,f_classif,chi2
+1,item,lasts
+2,lasts,does job
+3,does,job
+4,job,does
+5,does job,item decent

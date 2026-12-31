@@ -1,0 +1,172 @@
+feature,ranking,selected
+delivery,172,False
+grocery,171,False
+delivery quick,170,False
+packaging,169,False
+grocery item,168,False
+quick,167,False
+packaging plain,166,False
+job delivery,165,False
+plain,164,False
+bad want,163,False
+month,162,False
+price delivery,161,False
+average pros,160,False
+ordered,159,False
+electronics,158,False
+fashion,157,False
+poor like,156,False
+terrible like,155,False
+disappointing stopped,154,False
+fine does,153,False
+great family,152,False
+okay does,151,False
+okay pros,150,False
+poor arrived,149,False
+electronics item,148,False
+beauty,147,False
+fine expected,146,False
+special expected,145,False
+fashion item,144,False
+item,143,False
+okay expected,142,False
+disappointing want,141,False
+average expected,140,False
+ordered month,139,False
+superb works,138,False
+price ordered,137,False
+cons delivery,136,False
+loves delivery,135,False
+superb exactly,134,False
+disappointing like,133,False
+fine pros,132,False
+decent does,131,False
+excellent buy,130,False
+excellent works,129,False
+described packaging,128,False
+refund ordered,127,False
+beauty item,126,False
+poor want,125,False
+damaged packaging,124,False
+working delivery,123,False
+bad arrived,122,False
+special does,121,False
+special lasts,120,False
+loves ordered,119,False
+great buy,118,False
+home,117,False
+job packaging,116,False
+great works,115,False
+good works,114,False
+good family,113,False
+great exactly,112,False
+excellent exactly,111,False
+good exactly,110,False
+damaged ordered,109,False
+photo packaging,108,False
+bad stopped,107,False
+terrible arrived,106,False
+terrible want,105,False
+bad like,104,False
+perfectly delivery,103,False
+decent expected,102,False
+decent pros,101,False
+special pros,100,False
+superb family,99,False
+excellent family,98,False
+photo delivery,97,False
+worth exactly,96,False
+perfectly ordered,95,False
+cons packaging,94,False
+superb buy,93,False
+good buy,92,False
+okay lasts,91,False
+terrible stopped,90,False
+described delivery,89,False
+decent lasts,88,False
+average does,87,False
+worth arrived,86,False
+disappointing arrived,85,False
+lasts packaging,84,False
+worth family,83,False
+perfectly packaging,82,False
+home item,81,False
+lasts ordered,80,False
+damaged delivery,79,False
+working ordered,78,False
+described ordered,77,False
+job ordered,76,False
+poor stopped,75,False
+photo ordered,74,False
+loves packaging,73,False
+buy delivery,72,False
+worth works,71,False
+price packaging,70,False
+average lasts,69,False
+disappointing,68,False
+cons ordered,67,False
+working packaging,66,False
+refund delivery,65,False
+refund packaging,64,False
+worth stopped,63,False
+fine lasts,62,False
+buy packaging,61,False
+worth like,60,False
+item disappointing,59,False
+lasts delivery,58,False
+worth want,57,False
+buy ordered,56,False
+item poor,55,False
+bad,54,False
+item worth,53,False
+item okay,52,False
+item terrible,51,False
+great,50,False
+worth,49,False
+excellent,48,False
+item special,47,False
+item superb,46,False
+poor,45,False
+item bad,44,False
+good,43,False
+terrible,42,False
+cons,41,False
+does,40,False
+expected,39,False
+average,38,False
+fine,37,False
+decent,36,False
+okay,35,False
+special,34,False
+item great,33,False
+worth buy,32,False
+item excellent,31,False
+superb,30,False
+item good,29,False
+item average,28,False
+item fine,27,False
+item decent,26,False
+family,25,False
+described,24,False
+perfectly,23,False
+refund,22,False
+arrived,21,False
+stopped,20,False
+like,19,False
+pros,18,False
+expected price,17,False
+does job,16,False
+want,15,False
+arrived damaged,14,False
+stopped working,13,False
+like photo,12,False
+family loves,11,False
+exactly,10,False
+works,9,False
+pros cons,8,False
+price,7,False
+job,6,False
+lasts,5,False
+want refund,4,False
+damaged,3,False
+working,2,False
